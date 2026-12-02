@@ -1,0 +1,44 @@
+name: Preview animation (renders only, never posts)
+
+# Renders one script twice, without and with the extra animation (TINY_FX=1), and attaches both videos to the run.
+# Nothing is committed, queued or posted.
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Story script to render"
+        default: "story-bank/202612071400-train-ticket.txt"
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Install FFmpeg and fonts
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -y -o Acquire::Retries=3 || true
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          sudo apt-get install -y --no-install-recommends fonts-dejavu-core fonts-liberation || true
+      - name: Render without and with the extra animation
+        env:
+          SCRIPT: ${{ github.event.inputs.script }}
+        run: |
+          mkdir -p preview/before preview/after
+          python lesson.py "$SCRIPT" -o preview/before
+          TINY_FX=1 python lesson.py "$SCRIPT" -o preview/after
+          rm -rf preview/*/.tmp
+      - uses: actions/upload-artifact@v4
+        with:
+          name: animation-preview
+          path: preview
