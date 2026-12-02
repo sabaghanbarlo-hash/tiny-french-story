@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:04,882
+Bonjour ! Je voudrais une crêpe au chocolat.
+Hello! I'd like a chocolate crêpe.
+
+2
+00:00:05,182 --> 00:00:09,550
+Avec plaisir ! Vous voulez de la chantilly ?
+With pleasure! Would you like whipped cream?
+
+3
+00:00:09,850 --> 00:00:13,570
+Oui, un peu de chantilly, s'il vous plaît.
+Yes, a little whipped cream, please.
+
+4
+00:00:13,870 --> 00:00:17,974
+Voilà. Attention, c'est chaud !
+Here you go. Careful, it's hot!
+
+5
+00:00:18,274 --> 00:00:22,042
+Merci ! Ça fait combien ?
+Thanks! How much is it?
+
+6
+00:00:22,342 --> 00:00:24,718
+Quatre euros cinquante.
+Four euros fifty.
+
+7
+00:00:25,018 --> 00:00:28,618
+Tenez. Gardez la monnaie !
+Here. Keep the change!
+
+8
+00:00:28,918 --> 00:00:32,830
+Merci beaucoup ! Bon appétit !
+Thank you very much! Enjoy!
+
