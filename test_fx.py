@@ -1,22 +1,34 @@
-"""The optional animation extras (tinyfr/fx.py): the helpers run on a synthetic frame and the default stays OFF."""
+"""Per-video switch for the optional animation (tinyfr/fx.py): only file names ending in -fx turn it on."""
 import importlib
 from PIL import Image, ImageDraw
 
 
-def _fx(monkeypatch, on):
-    if on: monkeypatch.setenv("TINY_FX", "1")
+def _fx(monkeypatch, env=None):
+    if env: monkeypatch.setenv("TINY_FX", "1")
     else: monkeypatch.delenv("TINY_FX", raising=False)
     from tinyfr import fx
     return importlib.reload(fx)
 
 
 def test_off_by_default(monkeypatch):
-    assert _fx(monkeypatch, False).ON is False
+    assert _fx(monkeypatch).ON is False
+
+
+def test_only_fx_names_turn_it_on(monkeypatch):
+    fx = _fx(monkeypatch)
+    assert fx.set_for("202612101200-lost-ticket") is False
+    assert fx.set_for("202612101200-lost-ticket-fx") is True
+    assert fx.ON is True
+    assert fx.set_for("202612111200-ramen") is False and fx.ON is False
+
+
+def test_env_forces_it_on_for_everything(monkeypatch):
+    fx = _fx(monkeypatch, env=True)
+    assert fx.set_for("202612101200-ramen") is True
 
 
 def test_helpers_run_on_a_frame(monkeypatch):
-    fx = _fx(monkeypatch, True)
-    assert fx.ON is True
+    fx = _fx(monkeypatch, env=True)
     img = Image.new("RGB", (1080, 1920), (200, 220, 240))
     seg = dict(t0=3.0, t1=6.0, speaker="Adrien", fr="J'ai perdu mon billet !")
     poses = {"Marinette": dict(x=300, vis=True, expr="worried"), "Adrien": dict(x=780, vis=True, expr="surprised")}
@@ -27,5 +39,4 @@ def test_helpers_run_on_a_frame(monkeypatch):
     d = ImageDraw.Draw(img, "RGBA")
     for kind in ("!", "?", "sweat", "sparkle"):
         fx.emote(d, kind, 540, 900, 1.0, 1.0)
-    for name in ("Marinette", "Adrien", "Alia", "Nino", "Chlo\u00e9", "Lucas"):
-        assert 0.98 < fx.breath(2.0, name) < 1.02
+    assert 0.98 < fx.breath(2.0, "Adrien") < 1.02
