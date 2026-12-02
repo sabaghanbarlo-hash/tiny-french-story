@@ -1,0 +1,31 @@
+"""The optional animation extras (tinyfr/fx.py): the helpers run on a synthetic frame and the default stays OFF."""
+import importlib
+from PIL import Image, ImageDraw
+
+
+def _fx(monkeypatch, on):
+    if on: monkeypatch.setenv("TINY_FX", "1")
+    else: monkeypatch.delenv("TINY_FX", raising=False)
+    from tinyfr import fx
+    return importlib.reload(fx)
+
+
+def test_off_by_default(monkeypatch):
+    assert _fx(monkeypatch, False).ON is False
+
+
+def test_helpers_run_on_a_frame(monkeypatch):
+    fx = _fx(monkeypatch, True)
+    assert fx.ON is True
+    img = Image.new("RGB", (1080, 1920), (200, 220, 240))
+    seg = dict(t0=3.0, t1=6.0, speaker="Adrien", fr="J'ai perdu mon billet !")
+    poses = {"Marinette": dict(x=300, vis=True, expr="worried"), "Adrien": dict(x=780, vis=True, expr="surprised")}
+    heads = {"Marinette": (300, 700), "Adrien": (780, 690)}
+    fx.motes(img, 3.5); fx.emotes(img, seg, poses, heads, 3.4)
+    for t in (3.0, 3.4, 4.5, 5.9):
+        assert fx.camera(img, seg, poses, t).size == (1080, 1920)
+    d = ImageDraw.Draw(img, "RGBA")
+    for kind in ("!", "?", "sweat", "sparkle"):
+        fx.emote(d, kind, 540, 900, 1.0, 1.0)
+    for name in ("Marinette", "Adrien", "Alia", "Nino", "Chlo\u00e9", "Lucas"):
+        assert 0.98 < fx.breath(2.0, name) < 1.02
