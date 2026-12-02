@@ -61,11 +61,15 @@ jobs:
             STEM="${item%%=*}"; WHEN="${item#*=}"
             echo "== $STEM -> posts $WHEN"
             SRC="story-bank/$STEM.txt"
-            if python small.py "$SRC" -o site/videos \
+            case "$STEM" in
+              *-fx) FMT=story; RENDER="python lesson.py --sections story,vocab" ;;   # animated Story Reel
+              *)    FMT=small; RENDER="python small.py" ;;
+            esac
+            if $RENDER "$SRC" -o site/videos \
                && rm -rf site/videos/.tmp \
                && cp "story-bank/$STEM.caption" "site/videos/$STEM.caption.txt" \
                && python -c "import sys; from PIL import Image; s = sys.argv[1]; Image.open(f'site/videos/{s}.cover.png').convert('RGB').save(f'site/videos/{s}.jpg', quality=92)" "$STEM" \
-               && python queue_tool.py add --stem "$STEM" --media-dir site/videos --format small --post-at "$WHEN"
+               && python queue_tool.py add --stem "$STEM" --media-dir site/videos --format "$FMT" --post-at "$WHEN"
             then
               git mv "story-bank/$STEM.txt" "lessons/web/$STEM.txt"
               git mv "story-bank/$STEM.caption" "lessons/web/$STEM.caption"

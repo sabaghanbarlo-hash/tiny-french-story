@@ -1,0 +1,51 @@
+title: Paris Trip: Metro Ticket
+cast: Marinette, Adrien
+episode: 51
+scene: metro
+cover: Metro Ticket
+
+[story]
+@scene metro
+> Marinette enters left
+& Adrien enters left
+> Adrien walks to ticket machine
+Adrien: Je voudrais un ticket de métro. | I would like a metro ticket.
+> Marinette walks to ticket machine
+Marinette: Utilise la machine, c'est facile. | Use the machine, it's easy.
+> Adrien looks confused
+Adrien: Je ne comprends pas. | I don't understand.
+> Adrien buys a ticket
+Adrien: J'ai mon ticket ! | I have my ticket!
+> Marinette cheers
+Marinette: Super ! On prend la ligne un. | Great! We take line one.
+> Marinette walks to platform
+& Adrien walks to platform
+Adrien: C'est quelle direction ? | Which direction is it?
+Marinette: Direction La Défense. | Towards La Défense.
+> Adrien looks surprised
+Adrien: Oh non ! Ce n'est pas la bonne direction ! | Oh no! It's not the right direction!
+> Marinette laughs
+Marinette: Pas de problème. On marche ! | No problem. We walk!
+
+[vocab]
+- un ticket de métro — a metro ticket
+  Example: Je voudrais un ticket de métro.
+- je ne comprends pas — I don't understand
+  Example: Je ne comprends pas.
+- la direction — the direction
+  Example: C'est quelle direction ?
+- pas de problème — no problem
+  Example: Pas de problème.
+
+[grammar]
+- C'est quelle + noun ? — Which ... is it?
+  Example 1: C'est quelle direction ?
+  Example 2: C'est quelle ligne ?
+
+[quiz]
+Q: What does "Je ne comprends pas" mean?
+A) I don't understand.
+B) I don't know.
+C) I don't like it.
+Answer: A
+Explanation: "Je ne comprends pas" means "I don't understand."

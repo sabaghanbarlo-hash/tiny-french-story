@@ -1,0 +1,53 @@
+title: Paris Trip: Order a Coffee
+cast: Marinette, Adrien
+episode: 46
+scene: cafe
+cover: Order a Coffee
+
+[story]
+@scene cafe
+> Adrien enters left
+& Marinette enters left
+> Adrien walks to counter
+Adrien: Un café, s'il vous plaît. | A coffee, please.
+> Adrien buys a coffee
+> Marinette looks happy
+Marinette: Bravo ! Maintenant, dis merci. | Well done! Now say thank you.
+Adrien: Merci beaucoup ! | Thank you very much!
+> Marinette walks to counter
+Marinette: Moi, je voudrais un jus, s'il vous plaît. | Me, I would like a juice, please.
+> Marinette buys a juice
+> Adrien looks confused
+Adrien: Ça fait combien ? | How much is it?
+Marinette: Ça fait six euros. | It's six euros.
+> Adrien looks surprised
+Adrien: Six euros ? C'est cher ! | Six euros? That's expensive!
+> Marinette laughs
+Marinette: C'est Paris ! | That's Paris!
+> Adrien drinks the coffee
+Adrien: Mmm, il est très bon. | Mmm, it's very good.
+> Marinette cheers
+Marinette: Demain, on prend le métro ! | Tomorrow, we take the metro!
+
+[vocab]
+- un café, s'il vous plaît — a coffee, please
+  Example: Un café, s'il vous plaît.
+- ça fait combien ? — how much is it?
+  Example: Ça fait combien ?
+- c'est cher — it's expensive
+  Example: Six euros ? C'est cher !
+- merci beaucoup — thank you very much
+  Example: Merci beaucoup !
+
+[grammar]
+- Je voudrais + noun — I would like...
+  Example 1: Je voudrais un jus.
+  Example 2: Je voudrais un café.
+
+[quiz]
+Q: What does "Ça fait combien ?" mean?
+A) How much is it?
+B) What time is it?
+C) Where is it?
+Answer: A
+Explanation: "Ça fait combien ?" is how you ask the price.
