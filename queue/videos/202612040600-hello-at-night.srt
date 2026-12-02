@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,022
+Bonne nuit !
+Good night! (you can't say it when you arrive!)
+
+2
+00:00:02,272 --> 00:00:04,408
+Non, non !
+No, no!
+
+3
+00:00:04,658 --> 00:00:06,674
+Bonsoir !
+Good evening!
+
