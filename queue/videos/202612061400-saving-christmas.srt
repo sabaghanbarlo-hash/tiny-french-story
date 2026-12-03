@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:04,498
+Cat ! Le Père Noël est en retard !
+Cat! Santa is late!
+
+2
+00:00:04,798 --> 00:00:09,262
+Oh non ! Les cadeaux sont encore à l'atelier !
+Oh no! The gifts are still at the workshop!
+
+3
+00:00:09,562 --> 00:00:12,250
+Il faut aider le Père Noël !
+We must help Santa!
+
+4
+00:00:12,550 --> 00:00:16,798
+Je prends les cadeaux. Tu conduis le traîneau ?
+I'll take the gifts. Will you drive the sleigh?
+
+5
+00:00:17,098 --> 00:00:21,034
+Oui ! Vite, les rennes !
+Yes! Quick, reindeer!
+
+6
+00:00:21,334 --> 00:00:23,470
+Attention aux toits !
+Watch out for the roofs!
+
+7
+00:00:23,770 --> 00:00:27,850
+Voilà ! Tous les enfants ont des cadeaux !
+Done! All the children have gifts!
+
+8
+00:00:28,150 --> 00:00:31,150
+Joyeux Noël, tout le monde !
+Merry Christmas, everyone!
+
