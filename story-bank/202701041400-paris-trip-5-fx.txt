@@ -1,0 +1,48 @@
+title: Paris Trip: Eiffel Tower
+cast: Marinette, Adrien
+episode: 72
+scene: eiffel
+cover: Eiffel Tower
+
+[story]
+@scene eiffel
+> Marinette enters left
+& Adrien enters left
+> Adrien walks to viewpoint
+& Marinette walks to viewpoint
+> Adrien holds the phone
+Adrien: On prend une photo ? | Shall we take a photo?
+> Marinette jumps
+Marinette: Oui ! Souris ! | Yes! Smile!
+> Adrien looks excited
+Adrien: Wow ! Paris est magnifique ! | Wow! Paris is magnificent!
+> Marinette looks happy
+Marinette: Tu aimes Paris ? | Do you like Paris?
+Adrien: J'adore Paris ! | I love Paris!
+> Marinette cheers
+Marinette: Tu reviens bientôt ? | Will you come back soon?
+> Adrien waves
+Adrien: Oui ! À bientôt, Paris ! | Yes! See you soon, Paris!
+
+[vocab]
+- une photo — a photo
+  Example: On prend une photo ?
+- magnifique — magnificent
+  Example: Paris est magnifique !
+- à bientôt — see you soon
+  Example: À bientôt, Paris !
+- souris — smile
+  Example: Oui ! Souris !
+
+[grammar]
+- On + verb — we do...
+  Example 1: On prend une photo ?
+  Example 2: On prend le métro.
+
+[quiz]
+Q: What does "À bientôt" mean?
+A) See you soon
+B) Good morning
+C) Thank you
+Answer: A
+Explanation: "À bientôt" means "see you soon."

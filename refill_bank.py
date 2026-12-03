@@ -59,7 +59,11 @@ def post_time(name):
 
 
 def valid(path):
-    r = subprocess.run([sys.executable, os.path.join(ROOT, "small.py"), "--check", path], capture_output=True, text=True)
+    if stem(path).endswith("-fx"):           # animated Story script: check it with the Story checker
+        cmd = [sys.executable, os.path.join(ROOT, "validate_script.py"), path]
+    else:
+        cmd = [sys.executable, os.path.join(ROOT, "small.py"), "--check", path]
+    r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode != 0:
         log(f"::warning::{os.path.basename(path)} rejected by the script checker: {(r.stdout + r.stderr).strip()[-300:]}")
     return r.returncode == 0

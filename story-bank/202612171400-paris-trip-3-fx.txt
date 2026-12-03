@@ -1,0 +1,48 @@
+title: Paris Trip: Where Is It?
+cast: Marinette, Adrien
+episode: 54
+scene: street
+cover: Where Is It?
+
+[story]
+@scene street
+> Adrien enters left
+& Marinette enters left
+> Adrien holds the map
+Adrien: Marinette, où est la tour Eiffel ? | Marinette, where is the Eiffel Tower?
+> Marinette walks to lamp
+Marinette: Tout droit, puis à gauche. | Straight ahead, then left.
+> Adrien looks confused
+Adrien: À gauche ou à droite ? | Left or right?
+Marinette: À gauche ! | Left!
+> Adrien looks embarrassed
+Adrien: Je ne comprends pas la carte. | I don't understand the map.
+> Marinette laughs
+Marinette: Elle est à l'envers ! | It's upside down!
+> Adrien puts away the map
+Adrien: Oh ! Merci, Marinette. | Oh! Thanks, Marinette.
+> Marinette looks excited
+Marinette: Mais d'abord, un croissant ! | But first, a croissant!
+
+[vocab]
+- où est... ? — where is...?
+  Example: Où est la tour Eiffel ?
+- tout droit — straight ahead
+  Example: Tout droit, puis à gauche.
+- à gauche / à droite — left / right
+  Example: À gauche ou à droite ?
+- la carte — the map
+  Example: Je ne comprends pas la carte.
+
+[grammar]
+- Où est + noun ? — Where is...?
+  Example 1: Où est la tour Eiffel ?
+  Example 2: Où est la gare ?
+
+[quiz]
+Q: What does "à gauche" mean?
+A) To the left
+B) To the right
+C) Straight ahead
+Answer: A
+Explanation: "À gauche" means "to the left."

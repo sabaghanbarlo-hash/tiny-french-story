@@ -1,0 +1,47 @@
+title: Paris Trip: At the Bakery
+cast: Marinette, Adrien
+episode: 63
+scene: bakery
+cover: At the Bakery
+
+[story]
+@scene bakery
+> Adrien enters left
+& Marinette enters left
+> Adrien walks to counter
+Adrien: Une baguette, s'il vous plaît. | A baguette, please.
+> Adrien buys a baguette
+> Marinette walks to counter
+Marinette: Et pour moi, un croissant. | And for me, a croissant.
+> Marinette buys a croissant
+Adrien: C'est combien ? | How much is it?
+Marinette: Deux euros cinquante. | Two euros fifty.
+> Adrien eats the baguette
+Adrien: Mmm, c'est délicieux ! | Mmm, it's delicious!
+> Marinette eats the croissant
+Marinette: Moi aussi, j'adore ! | Me too, I love it!
+> Marinette cheers
+Marinette: Maintenant, direction la tour Eiffel ! | Now, to the Eiffel Tower!
+
+[vocab]
+- une baguette — a baguette
+  Example: Une baguette, s'il vous plaît.
+- un croissant — a croissant
+  Example: Et pour moi, un croissant.
+- c'est combien ? — how much is it?
+  Example: C'est combien ?
+- délicieux — delicious
+  Example: Mmm, c'est délicieux !
+
+[grammar]
+- Et pour moi, + noun — And for me, ...
+  Example 1: Et pour moi, un croissant.
+  Example 2: Et pour moi, une baguette.
+
+[quiz]
+Q: What does "Et pour moi" mean?
+A) And for me
+B) And for you
+C) And for them
+Answer: A
+Explanation: "Et pour moi" means "and for me."
