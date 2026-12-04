@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:03,582
+Je vais à la librairie pour emprunter un livre.
+I'm going to the library to borrow a book. (librairie = bookshop!)
+
+2
+00:00:03,832 --> 00:00:05,968
+Non, non !
+No, no!
+
+3
+00:00:06,218 --> 00:00:09,674
+La bibliothèque, pas la librairie !
+The library, not the bookshop!
+

@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:03,390
+Actuellement, je n'aime pas le café !
+Actually, I don't like coffee! (it means "currently"!)
+
+2
+00:00:03,640 --> 00:00:05,776
+Non, non !
+No, no!
+
+3
+00:00:06,026 --> 00:00:09,098
+En fait, je n'aime pas le café !
+Actually, I don't like coffee!
+
