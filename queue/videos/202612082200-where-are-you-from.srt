@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,022
+Tu viens d'où ?
+Where are you from?
+
+2
+00:00:02,272 --> 00:00:04,312
+Je viens de Paris.
+I'm from Paris.
+
+3
+00:00:04,562 --> 00:00:06,434
+Moi aussi !
+Me too!
+

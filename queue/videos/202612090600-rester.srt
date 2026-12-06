@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,166
+Je veux rester !
+I want to rest! (it means stay!)
+
+2
+00:00:02,416 --> 00:00:04,552
+Non, non !
+No, no!
+
+3
+00:00:04,802 --> 00:00:07,106
+Je veux me reposer !
+I want to rest!
+
