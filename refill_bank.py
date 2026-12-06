@@ -59,7 +59,13 @@ def post_time(name):
 
 
 def valid(path):
-    if stem(path).endswith("-fx"):           # animated Story script: check it with the Story checker
+    if stem(path).endswith("-scene"):        # scene-style Reel (tiny-scene-reels): check it with the scene renderer
+        scene = os.path.join(ROOT, "scene-reels", "scene_reel.py")
+        if not os.path.exists(scene):
+            log("::warning::scene-reels/ is not checked out, so scene scripts are not checked here")
+            return True
+        cmd = [sys.executable, scene, "fr", path, "--check"]
+    elif stem(path).endswith("-fx"):         # animated Story script: check it with the Story checker
         cmd = [sys.executable, os.path.join(ROOT, "validate_script.py"), path]
     else:
         cmd = [sys.executable, os.path.join(ROOT, "small.py"), "--check", path]

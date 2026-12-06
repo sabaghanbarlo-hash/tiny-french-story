@@ -32,12 +32,19 @@ jobs:
       STRICT_VOICE: "1"
     steps:
       - uses: actions/checkout@v4
+      - name: Get the scene renderer (tiny-scene-reels)
+        uses: actions/checkout@v4
+        with:
+          repository: sabaghanbarlo-hash/tiny-scene-reels
+          path: scene-reels
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
           cache: pip
       - name: Install Python packages
-        run: pip install -r requirements.txt
+        run: |
+          pip install -r requirements.txt
+          pip install -r scene-reels/fr/requirements.txt
       - name: Pick the scripts that are due
         id: plan
         run: python refill_bank.py
@@ -63,6 +70,7 @@ jobs:
             SRC="story-bank/$STEM.txt"
             case "$STEM" in
               *-fx) FMT=story; RENDER="python lesson.py --sections story,vocab" ;;   # animated Story Reel
+              *-scene) FMT=story; RENDER="python scene-reels/scene_reel.py fr" ;;       # scene-style Reel (tall, full-screen look)
               *)    FMT=small; RENDER="python small.py" ;;
             esac
             if $RENDER "$SRC" -o site/videos \
