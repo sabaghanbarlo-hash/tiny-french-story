@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:04,186
+J'ai chaud ! Il fait vraiment chaud.
+I'm hot! It's really hot.
+
+2
+00:00:04,486 --> 00:00:06,862
+Moi, j'ai froid.
+I'm cold.
+
+3
+00:00:07,162 --> 00:00:09,058
+Tu as soif ?
+Are you thirsty?
+
+4
+00:00:09,358 --> 00:00:12,166
+Oui, j'ai très soif !
+Yes, I'm very thirsty!
+
+5
+00:00:12,466 --> 00:00:15,034
+Moi, j'ai sommeil.
+I'm sleepy.
+
+6
+00:00:15,334 --> 00:00:17,566
+Tu as peur du noir ?
+Are you scared of the dark?
+
+7
+00:00:17,866 --> 00:00:21,778
+Non ! Mais j'ai peur des araignées.
+No! But I'm scared of spiders.
+
+8
+00:00:22,078 --> 00:00:26,734
+En français, on a chaud, froid, soif et peur.
+In French, we "have" hot, cold, thirst and fear.
+
