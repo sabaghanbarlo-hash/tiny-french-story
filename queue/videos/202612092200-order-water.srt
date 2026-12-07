@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:03,222
+Une carafe d'eau, s'il vous plaît.
+A jug of water, please.
+
+2
+00:00:03,472 --> 00:00:05,344
+Voilà !
+Here you go!
+
+3
+00:00:05,594 --> 00:00:07,466
+Merci !
+Thanks!
+
