@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:02,794
+Pardon, où est le lait ?
+Excuse me, where is the milk?
+
+2
+00:00:03,094 --> 00:00:05,590
+Au fond, à droite.
+At the back, on the right.
+
+3
+00:00:05,890 --> 00:00:07,762
+Et les œufs ?
+And the eggs?
+
+4
+00:00:08,062 --> 00:00:10,510
+Ils sont à côté du lait.
+They're next to the milk.
+
+5
+00:00:10,810 --> 00:00:13,234
+Je cherche aussi du pain.
+I'm also looking for bread.
+
+6
+00:00:13,534 --> 00:00:16,198
+Le pain est près de la caisse.
+The bread is near the checkout.
+
+7
+00:00:16,498 --> 00:00:18,538
+Merci beaucoup !
+Thank you very much!
+
+8
+00:00:18,838 --> 00:00:22,318
+De rien ! Bonne journée !
+You're welcome! Have a nice day!
+
