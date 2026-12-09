@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:05,410
+Cat ! Regarde ! Il a neigé !
+Cat! Look! It snowed!
+
+2
+00:00:05,710 --> 00:00:09,910
+Super ! On fait un bonhomme de neige ?
+Great! Shall we make a snowman?
+
+3
+00:00:10,210 --> 00:00:14,074
+Oui ! Je roule la grosse boule.
+Yes! I'm rolling the big ball.
+
+4
+00:00:14,374 --> 00:00:17,086
+Moi, je cherche un nez.
+I'm looking for a nose.
+
+5
+00:00:17,386 --> 00:00:21,130
+Une carotte ! C'est parfait !
+A carrot! It's perfect!
+
+6
+00:00:21,430 --> 00:00:25,702
+Il a froid ! Je lui donne mon écharpe.
+He's cold! I'm giving him my scarf.
+
+7
+00:00:26,002 --> 00:00:29,746
+Voilà ! Il est magnifique !
+There! He's magnificent!
+
+8
+00:00:30,046 --> 00:00:33,622
+Miaou ! Il fond déjà !
+Meow! He's already melting!
+
