@@ -1,0 +1,65 @@
+1
+00:00:06,550 --> 00:00:09,488
+Je voudrais un ticket de métro.
+I would like a metro ticket.
+
+2
+00:00:10,198 --> 00:00:13,928
+Utilise la machine, c'est facile.
+Use the machine, it's easy.
+
+3
+00:00:14,978 --> 00:00:17,292
+Je ne comprends pas.
+I don't understand.
+
+4
+00:00:18,892 --> 00:00:21,086
+J'ai mon ticket !
+I have my ticket!
+
+5
+00:00:23,386 --> 00:00:27,428
+Super ! On prend la ligne un.
+Great! We take line one.
+
+6
+00:00:29,678 --> 00:00:32,088
+C'est quelle direction ?
+Which direction is it?
+
+7
+00:00:32,588 --> 00:00:35,310
+Direction La Défense.
+Towards La Défense.
+
+8
+00:00:36,360 --> 00:00:40,618
+Oh non ! Ce n'est pas la bonne direction !
+Oh no! It's not the right direction!
+
+9
+00:00:42,818 --> 00:00:46,692
+Pas de problème. On marche !
+No problem. We walk!
+
+10
+00:00:47,342 --> 00:00:49,822
+un ticket de métro
+a metro ticket
+
+11
+00:01:00,070 --> 00:01:02,310
+je ne comprends pas
+I don't understand
+
+12
+00:01:11,790 --> 00:01:14,006
+la direction
+the direction
+
+13
+00:01:23,198 --> 00:01:25,486
+pas de problème
+no problem
+
