@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,022
+À bientôt !
+See you soon!
+
+2
+00:00:02,272 --> 00:00:05,080
+À bientôt, Marinette !
+See you soon, Marinette!
+
+3
+00:00:05,330 --> 00:00:07,226
+Bonne soirée !
+Have a good evening!
+

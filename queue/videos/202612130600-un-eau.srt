@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,718
+Un eau, s'il vous plaît !
+A water, please! (wrong word form!)
+
+2
+00:00:02,968 --> 00:00:05,104
+Non, non !
+No, no!
+
+3
+00:00:05,354 --> 00:00:07,874
+De l'eau, s'il vous plaît !
+Some water, please!
+

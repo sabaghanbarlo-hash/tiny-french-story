@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:03,030
+Au revoir, bonne journée !
+Goodbye, have a good day!
+
+2
+00:00:03,280 --> 00:00:05,944
+Merci, vous aussi !
+Thanks, you too!
+
+3
+00:00:06,194 --> 00:00:08,066
+À demain !
+See you tomorrow!
+
