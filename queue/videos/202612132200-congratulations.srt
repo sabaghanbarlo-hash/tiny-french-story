@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,718
+J'ai réussi mon examen !
+I passed my exam!
+
+2
+00:00:02,968 --> 00:00:05,080
+Félicitations !
+Congratulations!
+
+3
+00:00:05,330 --> 00:00:07,202
+Merci !
+Thanks!
+

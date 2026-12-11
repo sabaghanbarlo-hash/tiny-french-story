@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,022
+Je suis bon !
+I'm good! (it means you're a good person!)
+
+2
+00:00:02,272 --> 00:00:04,408
+Non, non !
+No, no!
+
+3
+00:00:04,658 --> 00:00:06,530
+Je vais bien !
+I'm doing well!
+

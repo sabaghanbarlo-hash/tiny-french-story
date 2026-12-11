@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,046
+Tu es prête ?
+Are you ready?
+
+2
+00:00:02,296 --> 00:00:04,840
+Oui, je suis prête !
+Yes, I'm ready!
+
+3
+00:00:05,090 --> 00:00:07,418
+Alors, on y va !
+Then let's go!
+
