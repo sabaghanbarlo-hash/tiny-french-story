@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:03,126
+Un addition, s'il vous plaît !
+A bill, please! (wrong word form!)
+
+2
+00:00:03,376 --> 00:00:05,512
+Non, non !
+No, no!
+
+3
+00:00:05,762 --> 00:00:08,570
+Une addition, s'il vous plaît !
+A bill, please!
+
