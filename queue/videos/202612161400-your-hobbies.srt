@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:02,602
+Qu'est-ce que tu aimes faire ?
+What do you like to do?
+
+2
+00:00:02,902 --> 00:00:05,158
+J'aime jouer au foot.
+I like playing football.
+
+3
+00:00:05,458 --> 00:00:08,482
+Moi, j'aime lire et dessiner.
+I like reading and drawing.
+
+4
+00:00:08,782 --> 00:00:10,798
+Tu dessines quoi ?
+What do you draw?
+
+5
+00:00:11,098 --> 00:00:13,666
+Des chats et des paysages.
+Cats and landscapes.
+
+6
+00:00:13,966 --> 00:00:15,886
+Je peux voir ?
+Can I see?
+
+7
+00:00:16,186 --> 00:00:19,018
+Oui, regarde mon carnet !
+Yes, look at my notebook!
+
+8
+00:00:19,318 --> 00:00:23,134
+Wow ! Tu as beaucoup de talent !
+Wow! You have a lot of talent!
+
