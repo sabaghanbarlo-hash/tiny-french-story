@@ -35,3 +35,18 @@ To move a Reel to another day, rename its two files (`.txt` and `.caption`) with
 | 28 | Fri Dec 04 | Culture | At the Christmas Market | At a French Christmas market 🎄🇫🇷 Say this |
 | 29 | Sat Dec 05 | Travel | Ordering a Crêpe | Order a crêpe in France 🥞🇫🇷 Say THIS |
 | 30 | Sun Dec 06 | Bugaboo & Cat | Saving Christmas | Bugaboo & Cat save Christmas 🎅🎄 |
+
+## Card Reels (new format, file names end in `-card`)
+
+Four card Reels post at 16:00 UTC on days that have no 18:00 scene Reel. They are rendered by `tiny-scene-reels/cards` and queued like the others.
+
+| Date | Name | Hook |
+|---|---|---|
+| Wed Dec 23 | pomme-de-terre-card | Apple + of + earth = ? 🍎🌍 |
+| Sat Dec 26 | soixante-dix-twist-card | 70 in French is NOT what you think 🔢 |
+| Tue Dec 29 | whatsthis-fruits-card | Know these 5 fruits 🍓🍋 |
+| Sun Jan 03 | quiz-avoir-card | In French you HAVE hunger 🍽️ |
+
+## Carousel posts (`bank-post/`)
+
+French-flavoured image carousels (fairytale and bakery themes) posted by `daily-post.yml` (Tue, Thu, Sat 16:00 UTC) in file-name order; posted names are in `posted-post.txt`. Needs the `IG_ACCOUNT` variable (already used by the Reels).

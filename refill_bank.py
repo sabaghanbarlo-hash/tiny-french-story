@@ -65,6 +65,12 @@ def valid(path):
             log("::warning::scene-reels/ is not checked out, so scene scripts are not checked here")
             return True
         cmd = [sys.executable, scene, "fr", path, "--check"]
+    elif stem(path).endswith("-card"):        # card Reel (kanji/word combos, quiz, what's this, twist): tiny-scene-reels/cards
+        card = os.path.join(ROOT, "scene-reels", "cards", "card_reel.py")
+        if not os.path.exists(card):
+            log("::warning::scene-reels/cards is not available, so card scripts are not checked here")
+            return True
+        cmd = [sys.executable, card, "fr", path, "--check"]
     elif stem(path).endswith("-fx"):         # animated Story script: check it with the Story checker
         cmd = [sys.executable, os.path.join(ROOT, "validate_script.py"), path]
     else:
