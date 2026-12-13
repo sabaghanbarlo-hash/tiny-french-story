@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,190
+Vous parlez anglais ?
+Do you speak English?
+
+2
+00:00:02,440 --> 00:00:04,312
+Un peu.
+A little.
+
+3
+00:00:04,562 --> 00:00:06,434
+Merci !
+Thanks!
+
