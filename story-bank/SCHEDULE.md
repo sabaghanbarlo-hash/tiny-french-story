@@ -50,3 +50,18 @@ Four card Reels post at 16:00 UTC on days that have no 18:00 scene Reel. They ar
 ## Carousel posts (`bank-post/`)
 
 French-flavoured image carousels (fairytale and bakery themes) posted by `daily-post.yml` (Tue, Thu, Sat 16:00 UTC) in file-name order; posted names are in `posted-post.txt`. Needs the `IG_ACCOUNT` variable (already used by the Reels).
+
+## More cards and carousels (added Dec 13)
+
+The regular Reels in this folder end on Jan 5. These four cards (16:00 UTC, every 3 days) continue the plan after that. They are rendered by `tiny-scene-reels/cards`.
+
+| Name | Type | Caption hook |
+|---|---|---|
+| 202701061600-arc-en-ciel-card | compound | Bow + in + sky = ? 🌈 |
+| 202701091600-quiz-couleurs-card | quiz | 4 colors in French. Can you get 4/4? 🎨 |
+| 202701121600-whatsthis-bakery-card | what's this | 6 words you need at a French bakery 🥖 |
+| 202701151600-porte-monnaie-card | compound | Carries + change = ? 👛 |
+
+Four more carousels in `bank-post/` (Tue, Thu, Sat 16:00 UTC): 03 school, 04 seaside, 05 detective, 06 magic cartoons. That is 6 carousels, 2 weeks.
+
+The same card scripts also run on YouTube as Shorts (see `tiny-french-youtube`, `cards/` folder and `PLAN.md`). The French was written with AI help: have a French speaker check new lines before they post.
