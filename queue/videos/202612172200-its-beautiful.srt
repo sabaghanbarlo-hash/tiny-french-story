@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,742
+Regarde la tour Eiffel !
+Look at the Eiffel Tower!
+
+2
+00:00:02,992 --> 00:00:04,864
+C'est beau !
+It's beautiful!
+
+3
+00:00:05,114 --> 00:00:07,610
+Oui, magnifique !
+Yes, magnificent!
+
