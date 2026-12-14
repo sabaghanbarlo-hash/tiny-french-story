@@ -5,6 +5,6 @@
  "post_at": "2026-12-13T18:00:00Z",
  "queued_at": "2026-12-09T19:33:10Z",
  "status": "pending",
- "attempts": 0,
+ "attempts": 1,
  "scheduled_by": "you"
 }
