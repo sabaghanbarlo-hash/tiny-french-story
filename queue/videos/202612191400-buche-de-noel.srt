@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:04,858
+Bonjour ! Je voudrais une bûche de Noël.
+Hello! I'd like a Yule log.
+
+2
+00:00:05,158 --> 00:00:07,534
+Pour combien de personnes ?
+For how many people?
+
+3
+00:00:07,834 --> 00:00:09,970
+Pour six personnes.
+For six people.
+
+4
+00:00:10,270 --> 00:00:12,550
+Chocolat ou vanille ?
+Chocolate or vanilla?
+
+5
+00:00:12,850 --> 00:00:15,490
+Chocolat, s'il vous plaît.
+Chocolate, please.
+
+6
+00:00:15,790 --> 00:00:17,662
+C'est pour quand ?
+When is it for?
+
+7
+00:00:17,962 --> 00:00:20,770
+C'est pour le vingt-quatre décembre.
+It's for December twenty-fourth.
+
+8
+00:00:21,070 --> 00:00:24,646
+Parfait ! Joyeux Noël !
+Perfect! Merry Christmas!
+
