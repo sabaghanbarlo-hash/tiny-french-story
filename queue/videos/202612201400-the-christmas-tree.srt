@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:03,106
+Cat, on décore le sapin !
+Cat, let's decorate the tree!
+
+2
+00:00:03,406 --> 00:00:05,950
+J'accroche les boules rouges.
+I'm hanging the red baubles.
+
+3
+00:00:06,250 --> 00:00:09,082
+Moi, je mets les guirlandes.
+I'm putting on the garlands.
+
+4
+00:00:09,382 --> 00:00:13,102
+Miaou ! Les lumières brillent !
+Meow! The lights are shining!
+
+5
+00:00:13,402 --> 00:00:17,986
+Attention, Cat ! Pas sur le sapin !
+Careful, Cat! Not on the tree!
+
+6
+00:00:18,286 --> 00:00:22,030
+Oups ! Le sapin tombe !
+Oops! The tree is falling!
+
+7
+00:00:22,330 --> 00:00:25,426
+Pas de panique, je le rattrape !
+Don't panic, I'll catch it!
+
+8
+00:00:25,726 --> 00:00:28,630
+Joyeux Noël, Bugaboo !
+Merry Christmas, Bugaboo!
+
