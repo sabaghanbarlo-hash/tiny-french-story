@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,334
+Je vais à le marché !
+I'm going to the market! (wrong!)
+
+2
+00:00:02,584 --> 00:00:04,720
+Non, non !
+No, no!
+
+3
+00:00:04,970 --> 00:00:07,130
+Je vais au marché !
+I'm going to the market!
+
