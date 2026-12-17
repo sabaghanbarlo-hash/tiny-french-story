@@ -13,7 +13,7 @@ MUTED = (96, 104, 130)
 CHARS = {
     "Marinette": dict(voice="fr-FR-DeniseNeural", hair=(34, 34, 44), hl=(74, 76, 98), skin=(253, 227, 203), jacket=(88, 130, 182), top=(250, 244, 232), edge=(62, 98, 146),
                       trouser=(236, 228, 212), shoe=(214, 64, 70), iris=(108, 56, 70), strap=(40, 52, 92), bag=(250, 244, 232), ribbon=(206, 54, 64)),
-    "Adrien": dict(voice="fr-FR-HenriNeural", hair=(120, 80, 52), hl=(160, 114, 80), hair_d=(92, 58, 36), brow=(92, 58, 36), skin=(253, 227, 203), jacket=(44, 58, 104),
+    "Adrien": dict(voice="fr-FR-HenriNeural", hair=(247, 208, 120), hl=(255, 238, 176), hair_d=(226, 170, 84), brow=(206, 154, 88), skin=(253, 227, 203), jacket=(44, 58, 104),
                    top=(250, 248, 244), edge=(30, 42, 80), trouser=(196, 160, 112), shoe=(110, 70, 48), iris=(108, 56, 70), strap=(120, 80, 52), bag=(150, 100, 64)),
     "Alia": dict(voice="fr-FR-DeniseNeural", hair=(145, 62, 48), hl=(205, 112, 78), hair_d=(105, 42, 38), brow=(105, 42, 38), skin=(253, 227, 203), jacket=(205, 153, 54), top=(255, 239, 204), edge=(160, 111, 43), trouser=(83, 72, 78), shoe=(255, 245, 232), iris=(92, 125, 92), strap=(120, 84, 56), bag=(205, 153, 54)),
     "Nino": dict(voice="fr-FR-HenriNeural", hair=(82, 53, 39), hl=(133, 91, 65), hair_d=(58, 38, 31), brow=(58, 38, 31), skin=(253, 227, 203), jacket=(54, 151, 145), top=(226, 245, 238), edge=(37, 112, 108), trouser=(65, 75, 88), shoe=(255, 255, 255), iris=(75, 142, 105), strap=(80, 80, 70), bag=(54, 151, 145)),
