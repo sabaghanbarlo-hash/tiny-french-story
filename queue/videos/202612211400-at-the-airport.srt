@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:03,418
+Bonjour, voici mon passeport.
+Hello, here's my passport.
+
+2
+00:00:03,718 --> 00:00:06,574
+Vous avez des bagages à enregistrer ?
+Do you have bags to check in?
+
+3
+00:00:06,874 --> 00:00:09,298
+Oui, une valise.
+Yes, one suitcase.
+
+4
+00:00:09,598 --> 00:00:12,526
+Voici votre carte d'embarquement.
+Here's your boarding pass.
+
+5
+00:00:12,826 --> 00:00:15,658
+À quelle porte, s'il vous plaît ?
+Which gate, please?
+
+6
+00:00:15,958 --> 00:00:18,982
+Porte douze, à quatorze heures.
+Gate twelve, at two p.m.
+
+7
+00:00:19,282 --> 00:00:23,194
+Merci. Où est la sécurité ?
+Thanks. Where is security?
+
+8
+00:00:23,494 --> 00:00:27,982
+Tout droit, puis à gauche. Bon vol !
+Straight ahead, then left. Have a good flight!
+
