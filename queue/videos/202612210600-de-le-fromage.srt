@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,550
+Je veux de le fromage !
+I want some the cheese! (wrong!)
+
+2
+00:00:02,800 --> 00:00:04,936
+Non, non !
+No, no!
+
+3
+00:00:05,186 --> 00:00:07,514
+Je veux du fromage !
+I want some cheese!
+

@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,910
+Aidez-moi, s'il vous plaît.
+Help me, please.
+
+2
+00:00:03,160 --> 00:00:05,392
+Qu'est-ce qui se passe ?
+What's going on?
+
+3
+00:00:05,642 --> 00:00:07,658
+Je suis perdu.
+I'm lost.
+
