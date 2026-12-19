@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:03,898
+Adrien ! Joyeux Noël !
+Adrien! Merry Christmas!
+
+2
+00:00:04,198 --> 00:00:07,270
+Joyeux Noël, Marinette !
+Merry Christmas, Marinette!
+
+3
+00:00:07,570 --> 00:00:10,402
+Je te souhaite de bonnes fêtes !
+I wish you happy holidays!
+
+4
+00:00:10,702 --> 00:00:14,326
+Merci ! Et bon réveillon !
+Thanks! And enjoy the Christmas Eve dinner!
+
+5
+00:00:14,626 --> 00:00:17,002
+On peut dire autre chose ?
+Can we say something else?
+
+6
+00:00:17,302 --> 00:00:21,238
+Oui : « Joyeuses fêtes » ou « Meilleurs vœux » !
+Yes: "Happy holidays" or "Best wishes"!
+
+7
+00:00:21,538 --> 00:00:26,146
+C'est joli ! Joyeuses fêtes, Adrien !
+That's pretty! Happy holidays, Adrien!
+
+8
+00:00:26,446 --> 00:00:29,014
+Meilleurs vœux à toi aussi !
+Best wishes to you too!
+
