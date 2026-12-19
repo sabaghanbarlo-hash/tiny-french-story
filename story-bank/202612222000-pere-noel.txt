@@ -1,0 +1,19 @@
+title: Santa Claus in French?
+cast: Adrien, Marinette
+episode: 91
+scene: street
+cover: Père Noël 🎅
+
+Adrien: Regarde, c'est Santa Claus ! | Look, it's Santa Claus!
+Marinette: En français, c'est « le Père Noël » ! | In French, it's "le Père Noël"!
+Adrien: Le « père » de Noël ? Comme un papa ? | Christmas's "father"? Like a dad?
+Marinette: Oui ! « Père » veut dire « father » ! | Yes! "Père" means "father"!
+Adrien: Quoi ?! Santa est le papa de Noël ?! | What?! Santa is Christmas's dad?!
+Marinette: Oui ! Et il habite au pôle Nord ! | Yes! And he lives at the North Pole!
+Adrien: Au pôle Nord ? Comme Santa ! | At the North Pole? Like Santa!
+Marinette: Oui, c'est le même homme ! | Yes, it's the same man!
+Adrien: Bonjour, Père Noël ! | Hello, Santa!
+
+vocab: le Père Noël | Santa Claus
+vocab: le père | the father
+vocab: le pôle Nord | the North Pole
