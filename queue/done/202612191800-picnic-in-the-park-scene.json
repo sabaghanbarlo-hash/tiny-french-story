@@ -4,7 +4,9 @@
  "format": "story",
  "post_at": "2026-12-19T18:00:00Z",
  "queued_at": "2026-12-16T01:28:35Z",
- "status": "pending",
+ "status": "posted",
  "attempts": 0,
- "scheduled_by": "you"
+ "scheduled_by": "you",
+ "posted_at": "2026-12-19T20:28:52Z",
+ "media_id": "17971307901212998"
 }
