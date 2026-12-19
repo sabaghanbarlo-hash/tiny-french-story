@@ -1,0 +1,19 @@
+title: Christmas Tree in French?
+cast: Adrien, Marinette
+episode: 90
+scene: street
+cover: Sapin de Noël 🎄
+
+Adrien: Regarde mon arbre de Noël ! | Look at my Christmas tree!
+Marinette: On dit plutôt « sapin de Noël » ! | We usually say "sapin de Noël"!
+Adrien: Un sapin ?! « Tree », c'est « arbre » ! | A "sapin"?! "Tree" is "arbre"!
+Marinette: Oui. Mais un sapin, c'est un arbre vert ! | Yes. But a "sapin" is a green tree!
+Adrien: Un arbre vert ? Pourquoi un mot spécial ? | A green tree? Why a special word?
+Marinette: Parce que c'est le roi de Noël ! | Because it's the king of Christmas!
+Adrien: Quoi ?! Je suis perdu ! | What?! I'm lost!
+Marinette: Pas grave ! Tout le monde comprend ! | No worries! Everyone understands!
+Adrien: Alors regarde mon beau sapin de Noël ! | Then look at my beautiful Christmas tree!
+
+vocab: un arbre | a tree
+vocab: un sapin de Noël | a Christmas tree
+vocab: vert | green

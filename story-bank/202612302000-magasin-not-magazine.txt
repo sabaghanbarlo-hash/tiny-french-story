@@ -1,0 +1,19 @@
+title: Magasin Is NOT a Magazine
+cast: Adrien, Marinette
+episode: 94
+scene: store
+cover: Magasin ≠ Magazine 📰
+
+Adrien: Je cherche un magasin pour lire. | I'm looking for a "magasin" to read.
+Marinette: Pour lire ? Un magasin, c'est une boutique ! | To read? A "magasin" is a shop!
+Adrien: Quoi ?! « Magasin » n'est pas « magazine » ? | What?! "Magasin" isn't "magazine"?
+Marinette: Non ! Un magazine, c'est « un magazine » ! | No! A magazine is "un magazine"!
+Adrien: Donc un magasin, c'est « a shop » ? | So a "magasin" is "a shop"?
+Marinette: Oui ! On achète un magazine dans un magasin ! | Yes! You buy a magazine in a shop!
+Adrien: Magasin, magazine... c'est presque pareil ! | Magasin, magazine... almost the same!
+Marinette: Presque ! Mais pas pareil ! | Almost! But not the same!
+Adrien: D'accord ! Je vais au magasin acheter un magazine ! | Okay! I'm going to the shop to buy a magazine!
+
+vocab: un magasin | a shop
+vocab: un magazine | a magazine
+vocab: acheter | to buy
