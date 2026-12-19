@@ -4,7 +4,9 @@
  "format": "mistake",
  "post_at": "2026-12-19T06:00:00Z",
  "queued_at": "2026-12-16T16:18:20Z",
- "status": "pending",
+ "status": "posted",
  "attempts": 0,
- "scheduled_by": "you"
+ "scheduled_by": "you",
+ "posted_at": "2026-12-19T06:54:03Z",
+ "media_id": "17939331105147918"
 }
