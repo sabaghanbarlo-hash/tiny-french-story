@@ -4,7 +4,9 @@
  "format": "practice",
  "post_at": "2026-12-20T22:00:00Z",
  "queued_at": "2026-12-18T11:35:37Z",
- "status": "pending",
+ "status": "posted",
  "attempts": 0,
- "scheduled_by": "you"
+ "scheduled_by": "you",
+ "posted_at": "2026-12-20T22:10:23Z",
+ "media_id": "18211645981375056"
 }
