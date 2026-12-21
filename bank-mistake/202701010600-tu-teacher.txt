@@ -1,0 +1,9 @@
+title: Adrien greeted his teacher like this. Rude!
+episode: 62
+scene: classroom
+
+Adrien: Salut ! Tu vas bien ? | Hi! You OK? (far too casual!)
+Marinette: Adrien ! C'est la prof ! | Adrien! That's the teacher!
+Marinette: Dis « Vous allez bien ? » | Say "Are you well?"
+
+vocab: Vous allez bien ? | voo za-LAY bya(n) | Are you well? (polite)
