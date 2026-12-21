@@ -1,0 +1,9 @@
+title: Adrien said this to Marinette. Oh no!
+episode: 65
+scene: cafe
+
+Adrien: Tu as l'air fatiguée, Marinette. | You look tired, Marinette.
+Marinette: Fatiguée ?! Moi ?! | Tired?! Me?!
+Marinette: Dis « Tu vas bien ? » | Say "Are you OK?"
+
+vocab: Tu vas bien ? | tew va bya(n) | Are you OK?
