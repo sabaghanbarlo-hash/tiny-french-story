@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:05,122
+Joyeux Noël, Adrien ! Voici ton cadeau.
+Merry Christmas, Adrien! Here's your gift.
+
+2
+00:00:05,422 --> 00:00:09,502
+Oh, merci ! Je peux l'ouvrir ?
+Oh, thanks! Can I open it?
+
+3
+00:00:09,802 --> 00:00:13,186
+Bien sûr ! Ouvre-le !
+Of course! Open it!
+
+4
+00:00:13,486 --> 00:00:17,062
+Un livre ! C'est parfait !
+A book! It's perfect!
+
+5
+00:00:17,362 --> 00:00:20,650
+Et voici ton cadeau, Marinette.
+And here's your gift, Marinette.
+
+6
+00:00:20,950 --> 00:00:24,430
+Un paquet ! C'est quoi ?
+A package! What is it?
+
+7
+00:00:24,730 --> 00:00:28,402
+C'est une surprise. Ouvre !
+It's a surprise. Open it!
+
+8
+00:00:28,702 --> 00:00:33,214
+Une écharpe ! Merci, c'est joli !
+A scarf! Thanks, it's pretty!
+
