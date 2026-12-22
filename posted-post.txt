@@ -2,3 +2,4 @@
 01-fairytale-words
 02-bakery-words
 03-school-words
+04-seaside-words
