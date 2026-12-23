@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,022
+Bonsoir !
+Good evening!
+
+2
+00:00:02,272 --> 00:00:06,208
+Bonsoir ! Une table pour deux ?
+Good evening! A table for two?
+
+3
+00:00:06,458 --> 00:00:08,666
+Oui, merci !
+Yes, thanks!
+

@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,214
+C'est trois heures !
+It's three hours! (wrong!)
+
+2
+00:00:02,464 --> 00:00:04,600
+Non, non !
+No, no!
+
+3
+00:00:04,850 --> 00:00:06,914
+Il est trois heures !
+It's three o'clock!
+
