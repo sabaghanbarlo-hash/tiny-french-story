@@ -1,0 +1,55 @@
+1
+00:00:06,050 --> 00:00:09,132
+Une baguette, s'il vous plaît.
+A baguette, please.
+
+2
+00:00:11,032 --> 00:00:13,946
+Et pour moi, un croissant.
+And for me, a croissant.
+
+3
+00:00:15,546 --> 00:00:17,668
+C'est combien ?
+How much is it?
+
+4
+00:00:18,168 --> 00:00:20,770
+Deux euros cinquante.
+Two euros fifty.
+
+5
+00:00:24,270 --> 00:00:27,280
+Mmm, c'est délicieux !
+Mmm, it's delicious!
+
+6
+00:00:30,780 --> 00:00:33,670
+Moi aussi, j'adore !
+Me too, I love it!
+
+7
+00:00:35,970 --> 00:00:39,484
+Maintenant, direction la tour Eiffel !
+Now, to the Eiffel Tower!
+
+8
+00:00:40,134 --> 00:00:42,254
+une baguette
+a baguette
+
+9
+00:00:51,878 --> 00:00:53,950
+un croissant
+a croissant
+
+10
+00:01:03,286 --> 00:01:05,358
+c'est combien ?
+how much is it?
+
+11
+00:01:14,046 --> 00:01:16,118
+délicieux
+delicious
+
