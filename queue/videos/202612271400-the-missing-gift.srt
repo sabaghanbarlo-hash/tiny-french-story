@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:04,258
+Cat ! Mon cadeau a disparu !
+Cat! My gift has disappeared!
+
+2
+00:00:04,558 --> 00:00:08,230
+Quoi ? Il était sous le sapin !
+What? It was under the tree!
+
+3
+00:00:08,530 --> 00:00:10,402
+Qui l'a pris ?
+Who took it?
+
+4
+00:00:10,702 --> 00:00:14,758
+Je regarde... Il y a des traces !
+I'm looking... There are tracks!
+
+5
+00:00:15,058 --> 00:00:17,698
+Des petites traces de pattes !
+Little paw prints!
+
+6
+00:00:17,998 --> 00:00:20,422
+Elles vont vers la cuisine.
+They go toward the kitchen.
+
+7
+00:00:20,722 --> 00:00:24,346
+Un chien ! Il a le cadeau !
+A dog! He has the gift!
+
+8
+00:00:24,646 --> 00:00:28,342
+Il le rend ! Quel gentil chien !
+He's giving it back! What a nice dog!
+
