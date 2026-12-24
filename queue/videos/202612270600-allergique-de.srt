@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,790
+Je suis allergique de noix !
+I'm allergic of nuts! (wrong!)
+
+2
+00:00:03,040 --> 00:00:05,176
+Non, non !
+No, no!
+
+3
+00:00:05,426 --> 00:00:07,874
+Je suis allergique aux noix !
+I'm allergic to nuts!
+
