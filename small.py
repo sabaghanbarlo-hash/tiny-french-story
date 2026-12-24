@@ -16,6 +16,10 @@ Script format:
 import argparse, asyncio, functools, glob, json, math, os, random, re, subprocess, sys, tempfile, time, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+try:                       # optional cozy lights for indoor backgrounds (cozy.py); COZY_LIGHTS=0 turns them off
+    import cozy as COZY
+except Exception:
+    COZY = None
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sprites import sprite, CHARS  # noqa: E402
@@ -328,6 +332,8 @@ def make_scene(scene, meta):
     d.rectangle((0, TABLE_TOP, W, H), fill=sc["floor"])
     for y in range(TABLE_TOP + 150, H, 100):
         d.line([(0, y), (W, y)], fill=tuple(int(v * 0.93) for v in sc["floor"]), width=3)
+    if COZY:                                          # cozy lights in rooms (outdoor scenes are left alone)
+        COZY.apply_inplace(bg, scene, floor_y=TABLE_TOP, layout="reel")
     if not meta.get("_cover"):   # the cover draws its own title, so it skips this header bar
         ep = f"Ep.{meta['episode']}  ·  " if meta.get("episode") else ""
         d.rounded_rectangle((60, 78, 1020, 232), radius=62, fill=(250, 247, 242, 245))
