@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:04,570
+Excusez-moi, le train pour Paris, c'est quelle voie ?
+Excuse me, which platform is the train to Paris?
+
+2
+00:00:04,870 --> 00:00:08,878
+Regardez le panneau. Voie sept.
+Look at the board. Platform seven.
+
+3
+00:00:09,178 --> 00:00:11,434
+Il part à quelle heure ?
+What time does it leave?
+
+4
+00:00:11,734 --> 00:00:14,086
+À dix-huit heures quinze.
+At 6:15 p.m.
+
+5
+00:00:14,386 --> 00:00:16,402
+Il est à l'heure ?
+Is it on time?
+
+6
+00:00:16,702 --> 00:00:19,990
+Non, il a dix minutes de retard.
+No, it's ten minutes late.
+
+7
+00:00:20,290 --> 00:00:24,922
+Merci ! Je peux composter mon billet ici ?
+Thanks! Can I validate my ticket here?
+
+8
+00:00:25,222 --> 00:00:29,638
+Oui, devant la voie. Bon voyage !
+Yes, in front of the platform. Have a good trip!
+
