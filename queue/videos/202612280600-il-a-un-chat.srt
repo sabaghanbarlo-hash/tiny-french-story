@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,454
+Il a un chat dans la rue !
+He has a cat in the street! (not "there is"!)
+
+2
+00:00:02,704 --> 00:00:04,840
+Non, non !
+No, no!
+
+3
+00:00:05,090 --> 00:00:07,514
+Il y a un chat dans la rue !
+There's a cat in the street!
+
