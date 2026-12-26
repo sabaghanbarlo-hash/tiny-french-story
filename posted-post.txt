@@ -4,3 +4,4 @@
 03-school-words
 04-seaside-words
 05-detective-words
+06-magic-words
