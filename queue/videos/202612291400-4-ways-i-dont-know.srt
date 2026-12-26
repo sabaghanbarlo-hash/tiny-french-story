@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:03,082
+Adrien, où est mon sac ?
+Adrien, where is my bag?
+
+2
+00:00:03,382 --> 00:00:05,254
+Je ne sais pas.
+I don't know.
+
+3
+00:00:05,554 --> 00:00:07,738
+Et ton téléphone ?
+And your phone?
+
+4
+00:00:08,038 --> 00:00:09,910
+Aucune idée !
+No idea!
+
+5
+00:00:10,210 --> 00:00:12,538
+Tu sais où est la clé ?
+Do you know where the key is?
+
+6
+00:00:12,838 --> 00:00:14,782
+Je n'en sais rien.
+I have no idea.
+
+7
+00:00:15,082 --> 00:00:16,954
+Et le chat ?
+And the cat?
+
+8
+00:00:17,254 --> 00:00:19,126
+Chais pas !
+Dunno! (very casual)
+
