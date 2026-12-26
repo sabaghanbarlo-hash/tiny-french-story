@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,286
+Tu aimes les huîtres ?
+Do you like oysters?
+
+2
+00:00:02,536 --> 00:00:05,152
+Non, je n'aime pas ça.
+No, I don't like that.
+
+3
+00:00:05,402 --> 00:00:07,490
+Pas de problème !
+No problem!
+
