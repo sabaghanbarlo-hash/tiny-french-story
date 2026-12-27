@@ -69,3 +69,12 @@ Confidence: medium for "steady and flat" (74 Reels), **low** for any formula (a 
 
 ## Checks
 - **The French has not been checked by a native speaker.** Please skim before they go live. Things I would check first: informal "Quel film vous allez voir ?", "composter mon billet", "Chais pas", the notes on "je suis plein", "la toilette" and "je t'adore" for friends, and "assister à".
+
+## Daily lesson videos (Instagram)
+
+| Date | Time (UTC) | Video |
+|---|---|---|
+| 2026-12-29 | 18:00 | Day 1: morning routine |
+| 2026-12-30 | 18:00 | Day 2: ordering at a café |
+
+To add more: write a script in tiny-scene-reels/scenes/day/ and add its date to `day-schedule.json`.
