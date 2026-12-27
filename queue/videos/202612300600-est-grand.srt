@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,286
+Marinette est grand !
+Marinette is tall! (wrong form for a girl!)
+
+2
+00:00:02,536 --> 00:00:04,672
+Non, non !
+No, no!
+
+3
+00:00:04,922 --> 00:00:06,866
+Elle est grande !
+She is tall!
+

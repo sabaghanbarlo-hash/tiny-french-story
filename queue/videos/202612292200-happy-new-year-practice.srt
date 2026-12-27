@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,022
+Bonne année !
+Happy New Year!
+
+2
+00:00:02,272 --> 00:00:04,912
+Bonne année et bonne santé !
+Happy New Year and good health!
+
+3
+00:00:05,162 --> 00:00:07,970
+Merci, pareillement !
+Thanks, likewise!
+
