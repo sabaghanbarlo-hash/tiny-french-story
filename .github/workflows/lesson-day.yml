@@ -1,0 +1,37 @@
+name: Queue daily lesson Reels
+on:
+  schedule:
+    - cron: "10 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: tiny-french-queue
+  cancel-in-progress: false
+jobs:
+  lesson:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: sabaghanbarlo-hash/tiny-scene-reels
+          path: scene-reels
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-cjk fonts-dejavu-core
+      - run: pip install -r scene-reels/fr/requirements.txt
+      - run: python day_queue.py
+      - name: Save the queue and refresh the video site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f day-queued.txt ] || exit 0
+          git config user.name "tiny-french-bot"; git config user.email "tiny-french-bot@users.noreply.github.com"
+          git add queue day-queued.txt
+          git commit -m "Queue daily lesson" || exit 0
+          git pull --rebase && git push
+          gh workflow run deploy-site.yml
