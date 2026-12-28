@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:03,442
+C'est le réveillon de la Saint-Sylvestre !
+It's New Year's Eve!
+
+2
+00:00:03,742 --> 00:00:06,022
+Il est presque minuit !
+It's almost midnight!
+
+3
+00:00:06,322 --> 00:00:10,642
+Dix, neuf, huit, sept, six !
+Ten, nine, eight, seven, six!
+
+4
+00:00:10,942 --> 00:00:14,806
+Cinq, quatre, trois, deux, un !
+Five, four, three, two, one!
+
+5
+00:00:15,106 --> 00:00:17,746
+Bonne année, Adrien !
+Happy New Year, Adrien!
+
+6
+00:00:18,046 --> 00:00:22,726
+Bonne année, Marinette ! Bonne santé !
+Happy New Year, Marinette! Good health!
+
+7
+00:00:23,026 --> 00:00:27,274
+En France, on dit « bonne année et bonne santé ».
+In France, we say "happy New Year and good health".
+
+8
+00:00:27,574 --> 00:00:30,502
+Et on dit aussi « meilleurs vœux » !
+And we also say "best wishes"!
+

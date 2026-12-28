@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:02,890
+Bonne année, Chloé !
+Happy New Year, Chloé!
+
+2
+00:00:03,190 --> 00:00:07,510
+Bonne année, Lucas ! Bonne santé !
+Happy New Year, Lucas! Good health!
+
+3
+00:00:07,810 --> 00:00:10,378
+Tu as une bonne résolution ?
+Do you have a New Year's resolution?
+
+4
+00:00:10,678 --> 00:00:14,230
+Oui, je veux apprendre une nouvelle langue !
+Yes, I want to learn a new language!
+
+5
+00:00:14,530 --> 00:00:17,818
+Moi, je veux faire plus de sport.
+I want to do more sport.
+
+6
+00:00:18,118 --> 00:00:20,686
+Et manger moins de chocolat ?
+And eat less chocolate?
+
+7
+00:00:20,986 --> 00:00:24,250
+Ha ha ! Peut-être pas !
+Ha ha! Maybe not!
+
+8
+00:00:24,550 --> 00:00:27,358
+Alors, à nos résolutions !
+Then, to our resolutions!
+
