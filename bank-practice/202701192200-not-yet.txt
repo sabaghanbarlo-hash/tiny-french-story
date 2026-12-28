@@ -1,0 +1,8 @@
+title: Say not yet in French in 10 seconds
+episode: 80
+scene: apartment
+
+Marinette: Tu as fini ? | Have you finished?
+Adrien: Pas encore. | Not yet.
+
+vocab: Pas encore | pah zahn-KOR | not yet

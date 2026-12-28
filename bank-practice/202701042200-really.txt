@@ -1,0 +1,8 @@
+title: Say really in French in 10 seconds
+episode: 65
+scene: cafe
+
+Marinette: Je vais au Japon ! | I'm going to Japan!
+Adrien: C'est vrai ? | Really?
+
+vocab: C'est vrai ? | say VREH | really

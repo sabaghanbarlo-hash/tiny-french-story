@@ -1,0 +1,14 @@
+title: Sunglasses in French?
+format: card
+type: glue
+
+ask: What's "sun" in French?
+word: soleil | sun
+ask: And "glasses"?
+word: lunettes | glasses
+ask: So sunglasses is...
+guess: soleil lunettes | sunglasses?
+say: No!
+real: lunettes de soleil | sunglasses
+shock: The words are backwards?!
+say: Glasses first, then "of sun".

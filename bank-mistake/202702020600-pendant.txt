@@ -1,0 +1,9 @@
+title: Adrien used pour for duration. Wrong!
+episode: 94
+scene: station
+
+Adrien: J'ai dormi pour deux heures. | I slept for two hours (wrong)
+Marinette: Pas « pour » ! | Not "pour"!
+Marinette: J'ai dormi pendant deux heures. | I slept for two hours.
+
+vocab: pendant | pahn-DAHN | during, for

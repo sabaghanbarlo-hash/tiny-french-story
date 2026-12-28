@@ -1,10 +1,78 @@
 [
-  {
-    "file": "day-01-morning.txt",
-    "post_at": "2026-12-29T18:00:00Z"
-  },
-  {
-    "file": "day-02-cafe.txt",
-    "post_at": "2026-12-30T18:00:00Z"
-  }
+ {
+  "file": "day-01-morning.txt",
+  "post_at": "2026-12-29T18:00:00Z"
+ },
+ {
+  "file": "day-02-cafe.txt",
+  "post_at": "2026-12-30T18:00:00Z"
+ },
+ {
+  "file": "day-03-le-or-la.txt",
+  "post_at": "2027-01-01T18:00:00Z"
+ },
+ {
+  "file": "day-04-un-une-des.txt",
+  "post_at": "2027-01-03T18:00:00Z"
+ },
+ {
+  "file": "day-05-ne-pas.txt",
+  "post_at": "2027-01-04T18:00:00Z"
+ },
+ {
+  "file": "day-06-age-and-hunger.txt",
+  "post_at": "2027-01-06T18:00:00Z"
+ },
+ {
+  "file": "day-07-the-verb-tre.txt",
+  "post_at": "2027-01-08T18:00:00Z"
+ },
+ {
+  "file": "day-08-saying-some.txt",
+  "post_at": "2027-01-10T18:00:00Z"
+ },
+ {
+  "file": "day-09-verbs-ending-in-er.txt",
+  "post_at": "2027-01-11T18:00:00Z"
+ },
+ {
+  "file": "day-10-the-easy-future.txt",
+  "post_at": "2027-01-13T18:00:00Z"
+ },
+ {
+  "file": "day-11-easy-questions.txt",
+  "post_at": "2027-01-15T18:00:00Z"
+ },
+ {
+  "file": "day-12-where-adjectives-go.txt",
+  "post_at": "2027-01-17T18:00:00Z"
+ },
+ {
+  "file": "day-13-petit-and-petite.txt",
+  "post_at": "2027-01-18T18:00:00Z"
+ },
+ {
+  "file": "day-14-au-la-aux.txt",
+  "post_at": "2027-01-20T18:00:00Z"
+ },
+ {
+  "file": "day-15-the-word-chez.txt",
+  "post_at": "2027-01-22T18:00:00Z"
+ },
+ {
+  "file": "day-16-mon-ma-mes.txt",
+  "post_at": "2027-01-24T18:00:00Z"
+ },
+ {
+  "file": "day-17-the-past-with-avoir.txt",
+  "post_at": "2027-01-25T18:00:00Z"
+ },
+ {
+  "file": "day-18-there-is.txt",
+  "post_at": "2027-01-27T18:00:00Z"
+ },
+ {
+  "file": "day-19-c-est-or-il-est.txt",
+  "post_at": "2027-01-29T18:00:00Z"
+ }
 ]

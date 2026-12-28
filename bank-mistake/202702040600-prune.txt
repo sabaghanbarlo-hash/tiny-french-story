@@ -1,0 +1,9 @@
+title: Adrien asked for prunes like this. Wrong!
+episode: 96
+scene: market
+
+Adrien: Je voudrais des prunes séchées... des prunes ! | He asked for plums.
+Marinette: Les prunes sont fraîches ! | "Prunes" are fresh plums!
+Marinette: Des pruneaux, s'il vous plaît. | Prunes, please.
+
+vocab: des pruneaux | day prew-NOH | prunes

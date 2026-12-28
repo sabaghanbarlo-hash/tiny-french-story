@@ -1,0 +1,8 @@
+title: Say I'm nervous in French in 10 seconds
+episode: 73
+scene: classroom
+
+Marinette: C'est à toi ! | Your turn!
+Adrien: J'ai le trac ! | I'm nervous!
+
+vocab: J'ai le trac | zhay luh TRAK | I'm nervous

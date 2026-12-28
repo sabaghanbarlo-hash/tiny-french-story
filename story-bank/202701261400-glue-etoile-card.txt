@@ -1,0 +1,14 @@
+title: Starfish in French?
+format: card
+type: glue
+
+ask: What's "star" in French?
+word: étoile | star
+ask: And "fish"?
+word: poisson | fish
+ask: So starfish is...
+guess: étoile poisson | starfish?
+say: No!
+real: étoile de mer | starfish
+shock: No fish at all?!
+say: It is a star of the sea.

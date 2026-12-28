@@ -1,0 +1,8 @@
+title: Say have a good trip in French in 10 seconds
+episode: 85
+scene: airport
+
+Marinette: Je pars ! | I'm leaving!
+Adrien: Bon voyage ! | Have a good trip!
+
+vocab: Bon voyage | bohn vwah-YAZH | have a good trip

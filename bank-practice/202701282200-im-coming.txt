@@ -1,0 +1,8 @@
+title: Say I'm coming in French in 10 seconds
+episode: 89
+scene: apartment
+
+Marinette: Adrien, on y va ! | Adrien, let's go!
+Adrien: J'arrive ! | I'm coming!
+
+vocab: J'arrive | zhah-REEV | I'm coming

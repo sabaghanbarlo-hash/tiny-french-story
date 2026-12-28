@@ -1,0 +1,8 @@
+title: Say I see in French in 10 seconds
+episode: 66
+scene: classroom
+
+Marinette: C'est comme ça. | It's like this.
+Adrien: Ah, je vois. | Ah, I see.
+
+vocab: je vois | zhuh VWAH | I see

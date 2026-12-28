@@ -1,0 +1,8 @@
+title: Say that's right in French in 10 seconds
+episode: 83
+scene: station
+
+Marinette: Le train est à trois heures ? | The train is at three?
+Adrien: C'est ça ! | That's right!
+
+vocab: C'est ça | say SAH | that's right

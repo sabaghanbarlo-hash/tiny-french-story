@@ -1,0 +1,9 @@
+title: Adrien listened to music wrong. Wrong!
+episode: 92
+scene: apartment
+
+Adrien: J'écoute à la musique. | I listen to to music.
+Marinette: Sans « à » ! | No "à"!
+Marinette: J'écoute de la musique. | I'm listening to music.
+
+vocab: écouter | ay-koo-TAY | to listen to

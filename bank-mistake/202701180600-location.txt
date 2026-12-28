@@ -1,0 +1,9 @@
+title: Adrien used location for a place. Wrong!
+episode: 79
+scene: street
+
+Adrien: C'est une jolie location ! | It's a pretty rental!
+Marinette: On loue quoi ? | What are we renting?
+Marinette: C'est un joli endroit ! | It's a pretty place!
+
+vocab: un endroit | uhn ahn-DRWAH | a place

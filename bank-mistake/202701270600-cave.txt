@@ -1,0 +1,9 @@
+title: Adrien talked about a cave. Wrong!
+episode: 88
+scene: apartment
+
+Adrien: Il y a un ours dans ma cave ! | There's a bear in my cellar!
+Marinette: Dans ta cave ? | In your cellar?
+Marinette: Il y a un ours dans la grotte. | There's a bear in the cave.
+
+vocab: une grotte | ewn GROHT | a cave

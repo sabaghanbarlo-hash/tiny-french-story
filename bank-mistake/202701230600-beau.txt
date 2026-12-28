@@ -1,0 +1,9 @@
+title: Adrien talked about weather wrong. Wrong!
+episode: 84
+scene: park
+
+Adrien: C'est beau aujourd'hui, il pleut pas. | It's pretty today.
+Marinette: Le temps ? | The weather?
+Marinette: Il fait beau aujourd'hui. | The weather is nice today.
+
+vocab: Il fait beau | eel feh BOH | The weather is nice

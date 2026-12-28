@@ -1,0 +1,9 @@
+title: Adrien ordered an entrée for the main course. Wrong!
+episode: 78
+scene: restaurant
+
+Adrien: Comme plat principal, une entrée. | As a main, a starter.
+Marinette: C'est le début ! | That's the start!
+Marinette: Comme plat, le poulet. | As a main, the chicken.
+
+vocab: une entrée | ewn ahn-TRAY | a starter

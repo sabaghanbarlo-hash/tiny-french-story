@@ -1,0 +1,8 @@
+title: Say I forgot in French in 10 seconds
+episode: 84
+scene: classroom
+
+Marinette: Et tes devoirs ? | And your homework?
+Adrien: J'ai oublié. | I forgot.
+
+vocab: J'ai oublié | zhay oo-blee-AY | I forgot

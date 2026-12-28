@@ -1,0 +1,9 @@
+title: Adrien asked for raisins like this. Wrong!
+episode: 85
+scene: market
+
+Adrien: Des raisins pour mon gâteau, s'il vous plaît. | Grapes for my cake, please.
+Marinette: Frais ou secs ? | Fresh or dried?
+Marinette: Des raisins secs, s'il vous plaît. | Raisins, please.
+
+vocab: des raisins secs | day reh-ZAN SEK | raisins

@@ -1,0 +1,8 @@
+title: Say welcome in French in 10 seconds
+episode: 61
+scene: apartment
+
+Marinette: Je suis là ! | I'm here!
+Adrien: Bienvenue ! | Welcome!
+
+vocab: Bienvenue | byan-vuh-NEW | welcome

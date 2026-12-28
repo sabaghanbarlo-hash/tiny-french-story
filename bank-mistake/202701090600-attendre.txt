@@ -1,0 +1,9 @@
+title: Adrien used the wrong word for attend. Wrong!
+episode: 70
+scene: classroom
+
+Adrien: J'attends le cours. | I'm waiting for the class.
+Marinette: Tu attends ? Entre ! | Waiting? Come in!
+Marinette: J'assiste au cours. | I'm attending the class.
+
+vocab: assister à | ah-sees-TAY ah | to attend

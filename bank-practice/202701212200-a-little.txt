@@ -1,0 +1,8 @@
+title: Say just a little in French in 10 seconds
+episode: 82
+scene: restaurant
+
+Marinette: Tu parles français ? | Do you speak French?
+Adrien: Un petit peu. | Just a little.
+
+vocab: Un petit peu | uhn puh-TEE PUH | just a little

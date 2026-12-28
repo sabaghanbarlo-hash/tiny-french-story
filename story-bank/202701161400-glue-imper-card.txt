@@ -1,0 +1,14 @@
+title: Raincoat in French?
+format: card
+type: glue
+
+ask: What's "rain" in French?
+word: pluie | rain
+ask: And "coat"?
+word: manteau | coat
+ask: So raincoat is...
+guess: pluie manteau | raincoat?
+say: No!
+real: imperméable | raincoat
+shock: Not even close?!
+say: It means "cannot be soaked".

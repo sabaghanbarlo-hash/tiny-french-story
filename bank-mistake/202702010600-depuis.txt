@@ -1,0 +1,9 @@
+title: Adrien said how long wrong. Wrong!
+episode: 93
+scene: classroom
+
+Adrien: J'ai appris le français pour un an. | I learned it for a year (wrong)
+Marinette: Et tu apprends encore ? | Are you still learning?
+Marinette: J'apprends le français depuis un an. | I've been learning French for a year.
+
+vocab: depuis | duh-PWEE | since, for

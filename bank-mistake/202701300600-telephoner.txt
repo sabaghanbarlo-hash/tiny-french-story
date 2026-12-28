@@ -1,0 +1,9 @@
+title: Adrien phoned his friend wrong. Wrong!
+episode: 91
+scene: street
+
+Adrien: Je téléphone mon ami. | I phone my friend (missing a word)
+Marinette: Il manque un mot ! | A word is missing!
+Marinette: Je téléphone à mon ami. | I'm phoning my friend.
+
+vocab: téléphoner à | tay-lay-foh-NAY ah | to phone

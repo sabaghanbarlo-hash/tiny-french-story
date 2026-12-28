@@ -1,0 +1,8 @@
+title: Under + sea = ?
+format: card
+type: compound
+
+part: sous | | | under
+part: marin | | | of the sea
+result: sous-marin | | | submarine
+tip: Under the sea.

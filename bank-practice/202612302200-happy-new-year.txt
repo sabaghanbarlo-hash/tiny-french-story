@@ -1,0 +1,8 @@
+title: Say Happy New Year in French in 10 seconds
+episode: 60
+scene: street
+
+Marinette: Bonne année ! | Happy New Year!
+Adrien: Meilleurs vœux ! | Best wishes!
+
+vocab: Bonne année | bun ah-NAY | Happy New Year

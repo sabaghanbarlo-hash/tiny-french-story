@@ -1,0 +1,9 @@
+title: Adrien said he was boring. Wrong!
+episode: 83
+scene: library
+
+Adrien: Je suis ennuyeux. | I'm a boring person.
+Marinette: Mais non ! | No you're not!
+Marinette: Je m'ennuie. | I'm bored.
+
+vocab: Je m'ennuie | zhuh mahn-NWEE | I'm bored

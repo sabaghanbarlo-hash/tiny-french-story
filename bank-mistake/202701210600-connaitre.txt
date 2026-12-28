@@ -1,0 +1,9 @@
+title: Adrien mixed up savoir and connaître. Wrong!
+episode: 82
+scene: street
+
+Adrien: Je sais Paris. | I know Paris (facts)
+Marinette: Non, non ! | No, no!
+Marinette: Je connais Paris. | I know Paris.
+
+vocab: Je connais | zhuh koh-NAY | I know (a place or person)

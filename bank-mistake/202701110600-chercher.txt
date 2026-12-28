@@ -1,0 +1,9 @@
+title: Adrien said he looks for wrong. Wrong!
+episode: 72
+scene: store
+
+Adrien: Je regarde pour mes clés. | I watch for my keys (not French)
+Marinette: Tu regardes quoi ? | Watching what?
+Marinette: Je cherche mes clés. | I'm looking for my keys.
+
+vocab: Je cherche | zhuh SHAIRSH | I'm looking for

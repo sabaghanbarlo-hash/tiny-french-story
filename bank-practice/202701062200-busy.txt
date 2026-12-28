@@ -1,0 +1,8 @@
+title: Say I'm busy in French in 10 seconds
+episode: 67
+scene: library
+
+Marinette: Tu es libre ? | Are you free?
+Adrien: Désolé, je suis occupé. | Sorry, I'm busy.
+
+vocab: Je suis occupé | zhuh swee oh-kew-PAY | I'm busy

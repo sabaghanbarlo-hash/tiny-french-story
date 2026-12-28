@@ -1,0 +1,9 @@
+title: Adrien said he visits his friend. Wrong!
+episode: 69
+scene: apartment
+
+Adrien: Je visite mon ami. | I tour my friend.
+Marinette: Ton ami est un musée ? | Is your friend a museum?
+Marinette: Je rends visite à mon ami. | I'm visiting my friend.
+
+vocab: rendre visite à | RON-druh vee-ZEET ah | to visit someone

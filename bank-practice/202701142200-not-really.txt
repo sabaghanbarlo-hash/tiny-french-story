@@ -1,0 +1,8 @@
+title: Say not really in French in 10 seconds
+episode: 75
+scene: cafe
+
+Marinette: Tu aimes le café ? | Do you like coffee?
+Adrien: Pas vraiment. | Not really.
+
+vocab: Pas vraiment | pah vreh-MAHN | not really

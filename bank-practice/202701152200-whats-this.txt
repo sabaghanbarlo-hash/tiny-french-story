@@ -1,0 +1,8 @@
+title: Say what's this in French in 10 seconds
+episode: 76
+scene: market
+
+Marinette: Regarde ! | Look!
+Adrien: Qu'est-ce que c'est ? | What is this?
+
+vocab: Qu'est-ce que c'est ? | kess kuh SAY | what's this

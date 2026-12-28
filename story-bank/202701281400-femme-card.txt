@@ -1,0 +1,8 @@
+title: Woman in French
+format: card
+type: twist
+
+guess: femme | fem | | woman
+real: femme | fam | | woman
+why: The e sounds like an a here.
+also: évidemment | ay-vee-da-MAHN | | obviously

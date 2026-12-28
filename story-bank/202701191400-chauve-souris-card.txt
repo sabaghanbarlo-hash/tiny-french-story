@@ -1,0 +1,8 @@
+title: Bald + mouse = ?
+format: card
+type: compound
+
+part: chauve | | | bald
+part: souris | | | mouse
+result: chauve-souris | | | bat
+tip: A bat is a "bald mouse" in French.

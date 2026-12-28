@@ -1,0 +1,9 @@
+title: Adrien used journée for a trip. Wrong!
+episode: 80
+scene: airport
+
+Adrien: Bonne journée à Japon ! | Good day to Japan!
+Marinette: Tu pars en voyage ! | You're going on a trip!
+Marinette: Bon voyage au Japon ! | Have a good trip to Japan!
+
+vocab: un voyage | uhn vwah-YAZH | a trip

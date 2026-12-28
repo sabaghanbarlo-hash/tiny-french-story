@@ -1,0 +1,9 @@
+title: Adrien mixed up fish and poison. Wrong!
+episode: 74
+scene: restaurant
+
+Adrien: Je voudrais du poison. | I'd like some poison.
+Marinette: Du poison ?! | Poison?!
+Marinette: Je voudrais du poisson. | I'd like some fish.
+
+vocab: poisson | pwah-SOHN | fish

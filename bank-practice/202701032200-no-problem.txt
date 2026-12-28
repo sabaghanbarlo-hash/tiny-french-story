@@ -1,0 +1,8 @@
+title: Say no problem in French in 10 seconds
+episode: 64
+scene: cafe
+
+Marinette: Désolé, je suis en retard. | Sorry I'm late.
+Adrien: Pas de problème ! | No problem!
+
+vocab: Pas de problème | pah duh proh-BLEM | no problem

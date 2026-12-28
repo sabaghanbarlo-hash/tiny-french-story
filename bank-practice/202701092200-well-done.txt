@@ -1,0 +1,8 @@
+title: Say well done in French in 10 seconds
+episode: 70
+scene: classroom
+
+Marinette: J'ai fini ! | I finished!
+Adrien: Bravo ! | Well done!
+
+vocab: Bravo | brah-VOH | well done

@@ -1,0 +1,9 @@
+title: Adrien said many friends wrong. Wrong!
+episode: 76
+scene: park
+
+Adrien: J'ai beaucoup des amis. | I have many of the friends.
+Marinette: Pas « des » ! | Not "des"!
+Marinette: J'ai beaucoup d'amis. | I have lots of friends.
+
+vocab: beaucoup de | boh-KOO duh | a lot of

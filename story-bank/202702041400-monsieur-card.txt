@@ -1,0 +1,8 @@
+title: Mister in French
+format: card
+type: twist
+
+guess: monsieur | mon-sewr | | sir
+real: monsieur | muh-SYUH | | sir
+why: This word does not follow the spelling.
+also: messieurs | may-SYUH | | gentlemen

@@ -1,0 +1,8 @@
+title: Say who is it in French in 10 seconds
+episode: 77
+scene: apartment
+
+Marinette: Toc, toc ! | Knock, knock!
+Adrien: C'est qui ? | Who is it?
+
+vocab: C'est qui ? | say KEE | who is it

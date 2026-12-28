@@ -1,0 +1,9 @@
+title: Adrien introduced his friend wrong. Wrong!
+episode: 77
+scene: cafe
+
+Adrien: Je vais introduire mon ami. | I'm going to insert my friend.
+Marinette: Présenter ! | Présenter!
+Marinette: Je te présente mon ami. | Let me introduce my friend.
+
+vocab: Je te présente | zhuh tuh pray-ZAHNT | Let me introduce

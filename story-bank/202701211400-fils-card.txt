@@ -1,0 +1,8 @@
+title: Son or thread?
+format: card
+type: twist
+
+guess: fils | feel | | son
+real: fils | feess | | son
+why: Fils meaning son ends with an s sound.
+also: fil | feel | | thread

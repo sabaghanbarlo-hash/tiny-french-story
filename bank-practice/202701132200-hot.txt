@@ -1,0 +1,8 @@
+title: Say it's hot in French in 10 seconds
+episode: 74
+scene: beach
+
+Marinette: Quel soleil ! | What sunshine!
+Adrien: Il fait chaud ! | It's hot!
+
+vocab: Il fait chaud | eel feh SHOH | it's hot

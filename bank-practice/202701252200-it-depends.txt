@@ -1,0 +1,8 @@
+title: Say it depends in French in 10 seconds
+episode: 86
+scene: street
+
+Marinette: Tu viens samedi ? | Are you coming Saturday?
+Adrien: Ça dépend. | It depends.
+
+vocab: Ça dépend | sah day-PAHN | it depends

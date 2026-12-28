@@ -1,0 +1,9 @@
+title: Adrien mixed up taking and passing an exam. Wrong!
+episode: 86
+scene: classroom
+
+Adrien: J'ai passé l'examen, je suis le meilleur ! | I took the exam (not: passed it)
+Marinette: Mais tu as réussi ? | But did you pass?
+Marinette: J'ai réussi l'examen ! | I passed the exam!
+
+vocab: réussir | ray-ew-SEER | to pass, succeed

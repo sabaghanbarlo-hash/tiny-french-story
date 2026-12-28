@@ -1,0 +1,9 @@
+title: Adrien mixed up above and below. Wrong!
+episode: 75
+scene: apartment
+
+Adrien: Le chat est dessus ! | The cat is on top! (it is under)
+Marinette: Non, regarde bien ! | No, look again!
+Marinette: Le chat est dessous. | The cat is underneath.
+
+vocab: dessous | duh-SOO | underneath

@@ -1,0 +1,8 @@
+title: Break + hazelnut = ?
+format: card
+type: compound
+
+part: casse | | | breaks
+part: noisette | | | hazelnut
+result: casse-noisette | | | nutcracker
+tip: It breaks the nut.
