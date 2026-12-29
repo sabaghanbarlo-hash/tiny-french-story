@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:03,414
+Salut ! Tu vas bien ?
+Hi! You OK? (far too casual!)
+
+2
+00:00:03,664 --> 00:00:07,216
+Adrien ! C'est la prof !
+Adrien! That's the teacher!
+
+3
+00:00:07,466 --> 00:00:10,010
+Dis « Vous allez bien ? »
+Say "Are you well?"
+
