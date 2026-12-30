@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:05,098
+Bonjour ! Une galette des rois, s'il vous plaît.
+Hello! A king cake, please.
+
+2
+00:00:05,398 --> 00:00:07,774
+Pour combien de personnes ?
+For how many people?
+
+3
+00:00:08,074 --> 00:00:11,914
+Pour quatre. Avec une couronne ?
+For four. With a crown?
+
+4
+00:00:12,214 --> 00:00:16,462
+Bien sûr ! Elle est à la frangipane.
+Of course! It's almond cream.
+
+5
+00:00:16,762 --> 00:00:19,090
+Il y a une fève dedans ?
+Is there a charm inside?
+
+6
+00:00:19,390 --> 00:00:23,518
+Oui ! Celui qui la trouve est le roi.
+Yes! Whoever finds it is king.
+
+7
+00:00:23,818 --> 00:00:27,922
+Chouette ! Je veux être la reine !
+Great! I want to be the queen!
+
+8
+00:00:28,222 --> 00:00:32,350
+Bonne chance ! Ça fait douze euros.
+Good luck! That's twelve euros.
+
