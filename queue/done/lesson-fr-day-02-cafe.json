@@ -4,7 +4,9 @@
  "format": "lesson",
  "post_at": "2026-12-30T18:00:00Z",
  "queued_at": "2026-12-28T14:09:39Z",
- "status": "pending",
+ "status": "posted",
  "attempts": 0,
- "scheduled_by": "you"
+ "scheduled_by": "you",
+ "posted_at": "2026-12-30T22:53:24Z",
+ "media_id": "18096190154247106"
 }
