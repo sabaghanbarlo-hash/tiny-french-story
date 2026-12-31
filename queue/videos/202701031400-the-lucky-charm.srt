@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:04,090
+Cat ! On mange la galette !
+Cat! We're eating the king cake!
+
+2
+00:00:04,390 --> 00:00:07,894
+Miaou ! Qui a la fève ?
+Meow! Who has the charm?
+
+3
+00:00:08,194 --> 00:00:10,738
+Je coupe quatre parts.
+I'm cutting four slices.
+
+4
+00:00:11,038 --> 00:00:14,854
+Hmm... Pas de fève dans ma part.
+Hmm... No charm in my slice.
+
+5
+00:00:15,154 --> 00:00:17,314
+Ni dans la mienne !
+Nor in mine!
+
+6
+00:00:17,614 --> 00:00:21,646
+Regarde ! Le chien a la fève !
+Look! The dog has the charm!
+
+7
+00:00:21,946 --> 00:00:24,634
+Alors, c'est lui le roi !
+So he's the king!
+
+8
+00:00:24,934 --> 00:00:27,094
+Vive le roi chien !
+Long live King Dog!
+
