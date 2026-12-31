@@ -1,0 +1,13 @@
+title: At school in French: how many do you know?
+episode: 9
+scene: classroom
+topic: At school
+
+Book | Le livre | luh LEE-vruh
+Pen | Le stylo | luh stee-LOH
+Pencil | Le crayon | luh kreh-YOHN
+Bag | Le sac | luh SAHK
+Teacher | Le professeur | luh proh-feh-SUHR
+Student | L’élève | lay-LEV
+Notebook | Le cahier | luh kah-YAY
+Homework | Les devoirs | lay duh-VWAHR

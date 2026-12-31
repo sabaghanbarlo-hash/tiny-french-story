@@ -1,0 +1,13 @@
+title: Weather in French: how many do you know?
+episode: 5
+scene: park
+topic: Weather
+
+It’s hot | Il fait chaud | eel feh SHOH
+It’s cold | Il fait froid | eel feh FRWAH
+It’s raining | Il pleut | eel PLUH
+It’s snowing | Il neige | eel NEZH
+It’s nice out | Il fait beau | eel feh BOH
+Sun | Le soleil | luh soh-LAY
+Cloud | Le nuage | luh new-AHZH
+Wind | Le vent | luh VAHN

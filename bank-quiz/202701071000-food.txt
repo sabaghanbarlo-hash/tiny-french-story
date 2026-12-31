@@ -1,0 +1,13 @@
+title: Food in French: how many do you know?
+episode: 2
+scene: cafe
+topic: Food
+
+Bread | Le pain | luh PAN
+Cheese | Le fromage | luh froh-MAHZH
+Apple | La pomme | lah POM
+Water | L’eau | LOH
+Milk | Le lait | luh LEH
+Egg | L’œuf | LUHF
+Chicken | Le poulet | luh poo-LEH
+Rice | Le riz | luh REE

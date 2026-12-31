@@ -1,0 +1,13 @@
+title: Colors in French: how many do you know?
+episode: 7
+scene: classroom
+topic: Colors
+
+Red | Rouge | roozh
+Blue | Bleu | bluh
+Green | Vert | vehr
+Yellow | Jaune | zhohn
+Black | Noir | nwahr
+White | Blanc | blahn
+Pink | Rose | rohz
+Purple | Violet | vee-oh-LEH

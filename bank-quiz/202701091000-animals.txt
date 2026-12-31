@@ -1,0 +1,13 @@
+title: Animals in French: how many do you know?
+episode: 3
+scene: park
+topic: Animals
+
+Cat | Le chat | luh SHAH
+Dog | Le chien | luh SHYAN
+Bird | L’oiseau | lwah-ZOH
+Fish | Le poisson | luh pwah-SOHN
+Horse | Le cheval | luh shuh-VAL
+Rabbit | Le lapin | luh lah-PAN
+Bear | L’ours | LOORS
+Mouse | La souris | lah soo-REE
