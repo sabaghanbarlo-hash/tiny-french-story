@@ -1,0 +1,13 @@
+title: Travel in French: how many do you know?
+episode: 10
+scene: station
+topic: Travel
+
+Train | Le train | luh TRAN
+Plane | L’avion | lah-VYOHN
+Ticket | Le billet | luh bee-YEH
+Suitcase | La valise | lah vah-LEEZ
+Station | La gare | lah GAHR
+Hotel | L’hôtel | loh-TEL
+Passport | Le passeport | luh pahss-POR
+Map | Le plan | luh PLAHN

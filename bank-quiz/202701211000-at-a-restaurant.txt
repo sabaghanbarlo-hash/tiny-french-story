@@ -1,0 +1,13 @@
+title: At a restaurant in French: how many do you know?
+episode: 8
+scene: restaurant
+topic: At a restaurant
+
+The menu | La carte | lah KART
+The bill | L’addition | lah-dee-SYOHN
+A glass | Un verre | uhn VEHR
+A fork | Une fourchette | ewn foor-SHET
+A knife | Un couteau | uhn koo-TOH
+A spoon | Une cuillère | ewn kwee-YEHR
+Please | S’il vous plaît | seel voo PLEH
+Enjoy your meal | Bon appétit | bohn ah-pay-TEE

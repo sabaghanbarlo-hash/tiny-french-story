@@ -1,0 +1,13 @@
+title: Body in French: how many do you know?
+episode: 12
+scene: classroom
+topic: Body
+
+Head | La tête | lah TET
+Hand | La main | lah MAN
+Foot | Le pied | luh PYAY
+Eyes | Les yeux | lay ZYUH
+Mouth | La bouche | lah BOOSH
+Nose | Le nez | luh NAY
+Ear | L’oreille | loh-RAY
+Hair | Les cheveux | lay shuh-VUH
