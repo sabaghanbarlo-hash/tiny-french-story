@@ -11,7 +11,7 @@ for item in json.load(open("day-schedule.json")):
     if when < now:
         print(f"::warning::{name}: its time has passed, change post_at in day-schedule.json"); continue
     subprocess.run([sys.executable, "scene-reels/lesson_reel.py", "scene-reels/scenes/day/fr/" + item["file"], "-o", "out-day"], check=True)
-    for ext in ("mp4", "caption.txt"):
+    for ext in ("mp4", "jpg", "caption.txt"):
         os.replace(f"out-day/{name}.{ext}", f"out-day/{stem}.{ext}")
     subprocess.run([sys.executable, "queue_tool.py", "add", "--stem", stem, "--media-dir", "out-day", "--format", "lesson", "--post-at", item["post_at"]], check=True)
     open("day-queued.txt", "a").write(name + "\n")
