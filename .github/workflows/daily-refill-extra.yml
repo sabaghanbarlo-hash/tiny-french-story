@@ -59,9 +59,9 @@ jobs:
             STYLE="${item%%:*}"; rest="${item#*:}"; STEM="${rest%%=*}"; WHEN="${rest#*=}"
             echo "== $STYLE $STEM -> posts $WHEN"
             SRC="bank-$STYLE/$STEM.txt"
-            if { if [ "$STYLE" = quiz ]; then python quiz_reel.py "$SRC" -o site/videos; else python practice_reel.py "$SRC" -o site/videos --style "$STYLE"; fi; } \
+            if { if [ "$STYLE" = quiz ]; then python quiz_reel.py "$SRC" -o site/videos; elif [ "$STYLE" = short ]; then python shortcut_reel.py "$SRC" -o site/videos; else python practice_reel.py "$SRC" -o site/videos --style "$STYLE"; fi; } \
                && rm -rf site/videos/.tmp \
-               && { [ "$STYLE" = quiz ] || python -c "import sys; from PIL import Image; s = sys.argv[1]; Image.open(f'site/videos/{s}.cover.png').convert('RGB').save(f'site/videos/{s}.jpg', quality=92)" "$STEM"; } \
+               && { [ "$STYLE" = quiz ] || [ "$STYLE" = short ] || python -c "import sys; from PIL import Image; s = sys.argv[1]; Image.open(f'site/videos/{s}.cover.png').convert('RGB').save(f'site/videos/{s}.jpg', quality=92)" "$STEM"; } \
                && python queue_tool.py add --stem "$STEM" --media-dir site/videos --format "$STYLE" --post-at "$WHEN"
             then
               git mv "$SRC" "lessons/web/$STEM.txt"
@@ -78,7 +78,7 @@ jobs:
         if: ${{ always() && steps.plan.outputs.plan != '' }}
         run: |
           git config user.name "tiny-french-bot"; git config user.email "tiny-french-bot@users.noreply.github.com"
-          git add -A queue bank-practice bank-mistake bank-quiz lessons/web
+          git add -A queue bank-practice bank-mistake bank-quiz bank-short lessons/web
           git commit -m "Refill queue (practice and mistake)" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
       - name: Refresh the website (queued videos)

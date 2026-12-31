@@ -1,0 +1,11 @@
+title: French people don’t say it like that
+episode: 1
+scene: cafe
+long: Je|ne|sais|pas
+drop: ne
+short: Ché|pa
+meaning: I don’t know
+pron: shay-PAH
+long2: Je suis fatigué
+short2: Chuis fatigué
+meaning2: I’m tired

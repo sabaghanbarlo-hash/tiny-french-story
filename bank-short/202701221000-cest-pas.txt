@@ -1,0 +1,11 @@
+title: French people don’t say it like that
+episode: 9
+scene: cafe
+long: Ce|n’est|pas|grave
+drop: n’est
+short: C’est|pas|grave
+meaning: It’s no big deal
+pron: seh pah GRAHV
+long2: Ce n’est pas vrai
+short2: C’est pas vrai
+meaning2: No way

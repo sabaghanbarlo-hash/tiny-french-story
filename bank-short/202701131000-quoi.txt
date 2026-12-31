@@ -1,0 +1,11 @@
+title: French people don’t say it like that
+episode: 5
+scene: cafe
+long: Qu’est-ce|que|tu|fais ?
+drop: 
+short: Tu|fais|quoi ?
+meaning: What are you doing?
+pron: tew feh KWAH
+long2: Qu’est-ce que tu veux ?
+short2: Tu veux quoi ?
+meaning2: What do you want?

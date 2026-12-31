@@ -1,0 +1,11 @@
+title: French people don’t say it like that
+episode: 12
+scene: classroom
+long: Je|vais|y aller
+drop: 
+short: J’vais|y aller
+meaning: I’m going to head off
+pron: shveh ee ah-LAY
+long2: Je vais voir
+short2: J’vais voir
+meaning2: I’ll see

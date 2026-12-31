@@ -1,0 +1,11 @@
+title: French people don’t say it like that
+episode: 2
+scene: park
+long: Tu|as|faim ?
+drop: 
+short: T’as|faim ?
+meaning: Are you hungry?
+pron: ta FAN
+long2: Tu as le temps ?
+short2: T’as le temps ?
+meaning2: Do you have time?
