@@ -33,9 +33,10 @@ def test_missing_english_reports_line_number():
         small.parse_story(GOOD.replace("Bonjour ! | Hello!", "Bonjour !", 1))
 
 
-def test_unknown_speaker_reports_line_number():
-    with pytest.raises(small.ScriptProblem, match="line 5"):
-        small.parse_story(GOOD.replace("Adrien: Bonjour !", "Sophie: Bonjour !", 1))
+def test_custom_speaker_names_are_accepted():
+    # any name can speak: the renderer gives guests a look and colour of their own
+    _, lines, _ = small.parse_story(GOOD.replace("Adrien: Bonjour !", "Sophie: Bonjour !", 1))
+    assert "Sophie" in [ln["speaker"] for ln in lines]
 
 
 def test_missing_title_and_no_dialogue_and_too_long():
