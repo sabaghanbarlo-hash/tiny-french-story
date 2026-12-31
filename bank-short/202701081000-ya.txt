@@ -1,0 +1,11 @@
+title: French people don’t say it like that
+episode: 3
+scene: apartment
+long: Il|y|a
+drop: Il
+short: Y|a
+meaning: there is
+pron: ya
+long2: Il n’y a pas de pain
+short2: Y a pas de pain
+meaning2: There’s no bread

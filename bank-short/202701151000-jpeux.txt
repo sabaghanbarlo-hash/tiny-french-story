@@ -1,0 +1,11 @@
+title: French people don’t say it like that
+episode: 6
+scene: park
+long: Je|ne|peux|pas
+drop: ne
+short: J’peux|pas
+meaning: I can’t
+pron: shpuh PAH
+long2: Je ne veux pas
+short2: J’veux pas
+meaning2: I don’t want to

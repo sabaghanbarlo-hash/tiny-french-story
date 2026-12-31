@@ -13,7 +13,7 @@ UTC = dt.timezone.utc
 ROOT = os.path.dirname(os.path.abspath(__file__))
 AHEAD = int(os.environ.get("DAYS_AHEAD", "3") or 3)
 DRY = "--dry-run" in sys.argv
-BANKS = {"practice": "bank-practice", "mistake": "bank-mistake", "quiz": "bank-quiz"}
+BANKS = {"practice": "bank-practice", "mistake": "bank-mistake", "quiz": "bank-quiz", "short": "bank-short"}
 
 
 def log(*a):
@@ -47,7 +47,7 @@ def post_time(name):
 
 
 def valid(path):
-    r = subprocess.run([sys.executable, os.path.join(ROOT, "quiz_reel.py" if os.path.basename(os.path.dirname(path)) == "bank-quiz" else "small.py"), "--check", path], capture_output=True, text=True)
+    r = subprocess.run([sys.executable, os.path.join(ROOT, {"bank-quiz": "quiz_reel.py", "bank-short": "shortcut_reel.py"}.get(os.path.basename(os.path.dirname(path)), "small.py")), "--check", path], capture_output=True, text=True)
     if r.returncode != 0:
         log(f"::warning::{os.path.basename(path)} rejected by the script checker: {(r.stdout + r.stderr).strip()[-300:]}")
     return r.returncode == 0

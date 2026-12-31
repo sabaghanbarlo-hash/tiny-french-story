@@ -1,0 +1,11 @@
+title: French people don’t say it like that
+episode: 4
+scene: classroom
+long: Tu|es|où ?
+drop: 
+short: T’es|où ?
+meaning: Where are you?
+pron: tay OO
+long2: Tu es prêt ?
+short2: T’es prêt ?
+meaning2: Are you ready?

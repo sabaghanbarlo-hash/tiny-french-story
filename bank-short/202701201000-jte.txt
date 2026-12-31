@@ -1,0 +1,11 @@
+title: French people don’t say it like that
+episode: 8
+scene: classroom
+long: Je|te|jure
+drop: 
+short: J’te|jure
+meaning: I swear
+pron: shtuh ZHEWR
+long2: Je te dis
+short2: J’te dis
+meaning2: I’m telling you

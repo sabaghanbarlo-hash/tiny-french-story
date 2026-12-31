@@ -1,0 +1,11 @@
+title: French people don’t say it like that
+episode: 7
+scene: apartment
+long: Il|faut|y aller
+drop: Il
+short: Faut|y aller
+meaning: We have to go
+pron: foh tee ah-LAY
+long2: Il faut attendre
+short2: Faut attendre
+meaning2: We have to wait

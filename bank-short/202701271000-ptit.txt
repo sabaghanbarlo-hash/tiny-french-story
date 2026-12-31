@@ -1,0 +1,11 @@
+title: French people don’t say it like that
+episode: 11
+scene: apartment
+long: Un|petit|peu
+drop: 
+short: Un|p’tit|peu
+meaning: a little bit
+pron: uhn ptee PUH
+long2: Mon petit frère
+short2: Mon p’tit frère
+meaning2: my little brother

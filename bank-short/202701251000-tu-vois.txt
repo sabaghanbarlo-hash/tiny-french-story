@@ -1,0 +1,11 @@
+title: French people don’t say it like that
+episode: 10
+scene: park
+long: Tu|ne|vois|pas ?
+drop: ne
+short: Tu|vois|pas ?
+meaning: Can’t you see?
+pron: tew vwah PAH
+long2: Je ne comprends pas
+short2: J’comprends pas
+meaning2: I don’t understand
