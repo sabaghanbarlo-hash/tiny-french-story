@@ -1,0 +1,55 @@
+1
+00:00:07,150 --> 00:00:09,464
+On prend une photo ?
+Shall we take a photo?
+
+2
+00:00:11,064 --> 00:00:14,290
+Oui ! Souris !
+Yes! Smile!
+
+3
+00:00:15,340 --> 00:00:19,310
+Wow ! Paris est magnifique !
+Wow! Paris is magnificent!
+
+4
+00:00:20,360 --> 00:00:22,578
+Tu aimes Paris ?
+Do you like Paris?
+
+5
+00:00:23,078 --> 00:00:25,320
+J'adore Paris !
+I love Paris!
+
+6
+00:00:27,620 --> 00:00:30,102
+Tu reviens bientôt ?
+Will you come back soon?
+
+7
+00:00:32,302 --> 00:00:36,272
+Oui ! À bientôt, Paris !
+Yes! See you soon, Paris!
+
+8
+00:00:36,922 --> 00:00:38,994
+une photo
+a photo
+
+9
+00:00:47,610 --> 00:00:49,730
+magnifique
+magnificent
+
+10
+00:00:59,114 --> 00:01:01,186
+à bientôt
+see you soon
+
+11
+00:01:10,330 --> 00:01:12,402
+souris
+smile
+
