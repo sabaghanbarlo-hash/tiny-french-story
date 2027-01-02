@@ -1,0 +1,10 @@
+1
+00:00:00,150 --> 00:00:02,382
+Je vais au Japon !
+I'm going to Japan!
+
+2
+00:00:02,632 --> 00:00:04,504
+C'est vrai ?
+Really?
+
