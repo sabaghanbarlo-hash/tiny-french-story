@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:03,010
+Demain, j'ai un examen !
+Tomorrow I have an exam!
+
+2
+00:00:03,310 --> 00:00:05,350
+Bonne chance !
+Good luck!
+
+3
+00:00:05,650 --> 00:00:09,514
+Merci ! J'ai un peu peur.
+Thanks! I'm a bit scared.
+
+4
+00:00:09,814 --> 00:00:13,822
+Bon courage ! Tu vas y arriver !
+Keep it up! You'll make it!
+
+5
+00:00:14,122 --> 00:00:17,362
+On dit aussi « bonne continuation » ?
+Do we also say "bonne continuation"?
+
+6
+00:00:17,662 --> 00:00:21,286
+Oui, pour quelqu'un qui continue un projet.
+Yes, for someone continuing a project.
+
+7
+00:00:21,586 --> 00:00:24,226
+Et « je croise les doigts » ?
+And "I'm crossing my fingers"?
+
+8
+00:00:24,526 --> 00:00:28,534
+Oui ! Je croise les doigts pour toi !
+Yes! I'm crossing my fingers for you!
+
